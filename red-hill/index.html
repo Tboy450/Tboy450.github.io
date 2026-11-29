@@ -221,8 +221,10 @@
       .latest-lid .split { align-items: center; }
       .gallery.coatings { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .gallery.coatings .g a { aspect-ratio: 4 / 3; }
+      .gallery.raster-samples { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 820px; }
+      .gallery.raster-samples .g a { aspect-ratio: 4 / 3; }
       .latest-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; }
-      @media (max-width: 620px) { .gallery.coatings { grid-template-columns: 1fr; } .latest-lid .vid { order: -1; } }
+      @media (max-width: 620px) { .gallery.coatings, .gallery.raster-samples { grid-template-columns: 1fr; } .latest-lid .vid { order: -1; } }
       .lb { padding: 0; border: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; overflow: visible; }
       .lb::backdrop { background: rgba(4, 7, 10, 0.88); }
       .lb img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; border-radius: 10px; }
@@ -542,7 +544,7 @@
       </div>
 
       <div class="tab-panel" id="lid-tests" role="tabpanel" aria-labelledby="tab-lid-tests" tabindex="-1">
-        <h2 class="panel-title">Samples &amp; tests</h2><div class="panel-intro"><h2>Engraving samples and test records</h2><div class="route-links"><a href="#latest-lid">First black-tin print</a><a href="#rock-design-tin">Rock-design video</a><a href="#red-hill-slate">Square slate</a><a href="#coating-trials">Black finishes</a><a href="#settings">Run records</a><a href="#earlier-lid-trials">Earlier lid trials</a><a href="#jig">Jig &amp; setup</a><a href="#line-dot-title">Line &amp; dot tests</a></div></div>
+        <h2 class="panel-title">Samples &amp; tests</h2><div class="panel-intro"><h2>Engraving samples and test records</h2><div class="route-links"><a href="#latest-lid">First black-tin print</a><a href="#black-tin-raster">Black-tin raster test</a><a href="#rock-design-tin">Rock-design video</a><a href="#red-hill-slate">Square slate</a><a href="#coating-trials">Black finishes</a><a href="#settings">Run records</a><a href="#earlier-lid-trials">Earlier lid trials</a><a href="#jig">Jig &amp; setup</a><a href="#line-dot-title">Line &amp; dot tests</a></div></div>
 
       <section id="latest-lid" class="latest-lid" aria-labelledby="latest-lid-title">
         <p class="eyebrow">Phase 2 · November 21, 2026</p>
@@ -554,6 +556,20 @@
             <div class="latest-links"><a class="btn" href="#rock-design-tin">Earlier Rock-design tin</a><a class="btn" href="#coating-trials">Compare painted finishes</a></div>
           </div>
           <figure class="vid sample"><video controls muted playsinline preload="metadata" poster="../assets/video/red-hill-first-black-tin-20261121-poster.webp" width="540" height="960" aria-label="First ordered black tin with the Red Hill Forest Products lid turned in the light"><source src="../assets/video/red-hill-first-black-tin-20261121.mp4" type="video/mp4" /><a href="../assets/video/red-hill-first-black-tin-20261121.mp4">Open the black-tin video</a></video><figcaption><b>Forest Products / Pine Salve · November 21.</b> Six-second silent clip.</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="black-tin-raster" aria-labelledby="black-tin-raster-title">
+        <p class="eyebrow">Material test · November 28, 2026</p>
+        <h2 id="black-tin-raster-title">Black-tin raster test</h2>
+        <div class="prose">
+          <p>One black-coated lid, 88 planned swatch positions. The test varied power, engraving speed and row spacing. The run took about 19 min 26 sec from first recorded movement to controller idle.</p>
+          <p>The photograph shows the lid after wiping. Some planned positions are faint, and reflections change how the marks read. The map gives the planned locations and settings for comparison. The test leaves the finish and repeatability open.</p>
+          <p><a href="../assets/workshop/black-tin-raster-numbered-map.webp">Open the full-size numbered raster map</a></p>
+        </div>
+        <div class="gallery raster-samples">
+          <figure class="g fit dark sample"><a href="../assets/workshop/black-tin-raster-after-wipe.webp" data-lb><img src="../assets/workshop/black-tin-raster-after-wipe.webp" width="1080" height="1000" loading="lazy" alt="After-wipe photo of a round black tin lid with rows of small, unevenly visible raster swatches" /></a><figcaption><b>After wiping.</b> Photograph of the physical test lid.</figcaption></figure>
+          <figure class="g fit dark"><a href="../assets/workshop/black-tin-raster-numbered-map.webp" data-lb><img src="../assets/workshop/black-tin-raster-numbered-map.webp" width="2470" height="1430" loading="lazy" alt="Numbered diagram of 88 planned test positions, with a reference table for power, speed and row spacing" /></a><figcaption><b>Numbered raster map.</b> Planned swatch positions and settings.</figcaption></figure>
         </div>
       </section>
 
