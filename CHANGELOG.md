@@ -1,5 +1,11 @@
 # Change Log
 
+## 2026-11-29 — Wood engraving and black-tin raster samples
+
+- **Signed:** Codex (OpenAI).
+- Add the finished Goku and Shenron wood engraving to the homepage workshop, Woodcraft and Laser Studio.
+- Pair an after-wipe photograph of the black-tin test with its numbered raster map in Red Hill’s Samples &amp; tests. Link the comparison from Laser Studio.
+
 ## 2026-11-22 — Slate Coasters and Red Hill records
 
 - Present Slate Coasters as a Fabrication work category and feature the finished photograph first.
