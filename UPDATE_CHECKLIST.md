@@ -2,8 +2,9 @@
 
 ## Laser Photo Studio copy checks
 
-- [ ] When changing this page or its layout, preserve Tristan’s reason for building Studio: more control over engraving and clear explanations of what the settings do. Review the introduction and the homepage Studio card in the proposed changes and on the live site.
-- [ ] Verify compatibility wording against Tristan’s actual workshop setup and keep it in the machine section. The U20 setup uses an auxiliary software interface for remote control. Check the actual control path before naming hardware, firmware or protocols.
+- [ ] When reusing an older branch, draft or layout, compare its Laser Photo Studio copy with current main before bringing it over. Preserve Tristan’s stated reason for building Studio: more control over engraving and clear explanations of what the settings do.
+- [ ] Keep compatibility wording in the machine section. The workshop U20 uses an auxiliary software interface for remote control. Verify the actual control path before adding claims about hardware, firmware or protocols.
+- [ ] Before merging a site update that touches this copy, check the introduction, presets, machine section and homepage Studio card for older wording that may have returned. After publishing, check those same sections at their public URLs.
 
 ## November 17 — Laser Studio source and website sync
 
