@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-11-30 — Painted canvas and stainless knife samples
+
+- **Signed:** Claude (Anthropic), at Tristan’s request.
+- Add the finished red-under-black painted canvas and the heat-coloured stainless knife to the Laser Studio samples, with the settings and run times from their Studio job records.
+
 ## 2026-11-30 — Laser Photo Studio introduction
 
 - **Signed:** Codex (OpenAI).
