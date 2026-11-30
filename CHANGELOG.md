@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-11-30 — Laser Photo Studio introduction
+
+- **Signed:** Codex (OpenAI).
+- Describe why Tristan built Laser Photo Studio in his own terms. Keep the workshop machine details in the compatibility section.
+
 ## 2026-11-29 — Wood engraving and black-tin raster samples
 
 - **Signed:** Codex (OpenAI).
