@@ -4,6 +4,7 @@
 
 - **Signed:** Claude (Anthropic), at Tristan’s request.
 - Add the finished red-under-black painted canvas and the heat-coloured stainless knife to the Laser Studio samples, with the settings and run times from their Studio job records.
+- Add the frosted Red Hill label on a blue glass candle jar to the same gallery.
 
 ## 2026-11-30 — Laser Photo Studio introduction
 
