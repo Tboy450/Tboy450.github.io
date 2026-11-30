@@ -3,7 +3,8 @@
 ## 2026-11-30 — Laser Photo Studio introduction
 
 - **Signed:** Codex (OpenAI).
-- Describe why Tristan built Laser Photo Studio in his own terms. Keep the workshop machine details in the compatibility section.
+- Describe Tristan’s experience with the LaserGRBL interface and why he built Laser Photo Studio.
+- Explain the verified U20 setup and what other machines would need for compatibility testing.
 
 ## 2026-11-29 — Wood engraving and black-tin raster samples
 
