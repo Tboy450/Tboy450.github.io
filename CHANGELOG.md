@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-05 — Red Hill slate gallery caption
+
+- **Signed:** Codex (OpenAI).
+- Put the matched Red Hill slate elapsed time beside its finished photograph in Laser Photo Studio.
+
 ## 2026-12-05 — Printed lithophane
 
 - **Signed:** Codex (OpenAI).
