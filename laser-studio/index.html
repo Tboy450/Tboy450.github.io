@@ -217,16 +217,21 @@
           <tr><td>Pine wood</td><td><span class="badge live">Physical samples recorded</span></td><td>Layered photo shading, lettering and outline examples are documented from physical plank tests.</td></tr>
           <tr><td>Black anodized aluminum</td><td><span class="badge live">Physical samples recorded</span></td><td>Dot-pattern engraving is documented on card samples.</td></tr>
           <tr><td>Coated steel lids</td><td><span class="badge live">Line test recorded</span></td><td>A vector-line setting is recorded for decorative marks; it is not a photo-engraving recipe.</td></tr>
+          <tr><td>Black-coated tin</td><td><span class="badge dev">Project testing</span></td><td><a href="/red-hill/#latest-lid">Red Hill</a> records the first print on the ordered black tins and an 88-swatch raster test lid.</td></tr>
+          <tr><td>Glass</td><td><span class="badge live">Physical sample recorded</span></td><td>A frosted dot-engraved label on a bare cobalt-blue jar, run flat on the bed.</td></tr>
+          <tr><td>Stainless steel</td><td><span class="badge live">Physical sample recorded</span></td><td>Slow-pass heat colours on a chef’s knife, with no ink or coating.</td></tr>
+          <tr><td>Painted canvas</td><td><span class="badge live">Physical sample recorded</span></td><td>The laser removes black paint to reveal the red canvas underneath.</td></tr>
+          <tr><td>Painted cardboard</td><td><span class="badge dev">Study in progress</span></td><td>A coating and alignment study.</td></tr>
           <tr><td>Reflective tin</td><td><span class="badge dev">Project testing</span></td><td>Red Hill records the tin-specific ladder, wipe findings, a newer darker-copper result and comparisons against paint and prefinished black tins.</td></tr>
           <tr><td>Raw slate</td><td><span class="badge live">Physical samples documented</span></td><td><a href="#slate-coasters">Artemis’s Place</a> records the first successful slate coaster; its exact run mapping remains open. A separate <a href="/red-hill/#red-hill-slate">94 mm Red Hill square slate</a> has a matched completed job and finished photograph, with about 49 minutes 18 seconds runner elapsed.</td></tr>
           <tr><td>Other materials</td><td><span class="badge">Starting point / experimental</span></td><td>These remain test candidates until a result is established on this machine.</td></tr>
         </tbody>
       </table>
       <details class="studio-details"><summary>Slate coaster settings and comparison notes</summary><div>
-        <p>The earlier prepared job records Stucki dots, light-mark polarity, left-to-right scanning, 50% power, 3500 mm/min engraving and 0.10 mm rows, with no added sharpening. A later setup adds independent laser-off return speed. Those values describe preparation; they have not yet been independently matched to the run in these photographs.</p>
-        <p>The next record should tie the finished sample to its exact artwork and saved job, focus and placement, settings, actual duration and cleaned surface. Further samples can then test contrast and detail without assuming one result establishes a general slate preset.</p>
-        <p>Preserve fine portrait and fur detail in future comparisons: earlier pine work and this slate sample support testing local adjustments before simplifying the source. The reflected scene in the sunglasses survived; the remaining question is the mirrored-glass appearance. A proposed masked tonal inversion would change only the original lens pixels and compare the result with the untouched image and actual burn map. Earlier generated comparisons do not establish that method.</p>
-        <p>A controlled Stucki/Floyd–Steinberg comparison could examine fur, beard, eyes and lettering at the same physical scale and job settings. Neither method has been established as the winner for this project.</p>
+        <p>The earlier prepared job records Stucki dots, light-mark polarity, left-to-right scanning, 50% power, 3500 mm/min engraving and 0.10 mm rows, with no added sharpening. A later setup adds independent laser-off return speed. Matching these values to the finished run is in progress.</p>
+        <p>Next: tie the finished sample to its saved job, focus and placement, settings, run time and cleaned surface, then test contrast and detail on further samples.</p>
+        <p>Preserve fine portrait and fur detail in future comparisons: earlier pine work and this slate sample support testing local adjustments before simplifying the source. The reflected scene in the sunglasses survived; the remaining question is the mirrored-glass appearance. A proposed masked tonal inversion would change only the original lens pixels and compare the result with the untouched image and actual burn map.</p>
+        <p>A controlled Stucki/Floyd–Steinberg comparison could examine fur, beard, eyes and lettering at the same physical scale and job settings. No method has been chosen yet.</p>
         <p>Mixed scan directions remain future research: one-direction detail and two-direction broad areas would need one master dot map, a shared canvas and coordinates, and proof that the split leaves no missing or overlapping active dots. Wood-relief and depth-map experiments are a separate future workstream.</p>
       </div></details>
       <div class="page-links">
@@ -280,14 +285,19 @@
           <p>These additions are implemented in the workshop application. They build on the original five-step workflow rather than remaining ideas for a future app.</p>
           <div class="page-grid">
             <article class="page-card"><h3>Scan direction and return speed</h3><p>Choose alternating rows or left-to-right marking. A separate laser-off return-speed control changes the movement between rows without changing engraving speed or power, and saves with the preset and job.</p></article>
-            <article class="page-card"><h3>Saved setup and inspection moves</h3><p>Keep the artwork and job setup available, park to inspect the piece and return to job zero. Physical alignment still needs checking after an interruption.</p></article>
-            <article class="page-card"><h3>Saved USB-port choices</h3><p>Keep known ports available and refresh device detection without silently switching the selection. This addresses using different USB sockets; it does not release another running sender.</p></article>
+            <article class="page-card"><h3>Saved setup and inspection moves</h3><p>Keep the artwork and job setup available, park to inspect the piece and return to job zero. Check the physical alignment after any interruption.</p></article>
+            <article class="page-card"><h3>Saved USB-port choices</h3><p>Keep known ports available and refresh device detection without silently switching the selection. This handles moving between USB sockets.</p></article>
+            <article class="page-card"><h3>Flush tin jig layout</h3><p>A 3 × 3 layout for upright lids with editable center spacing. Each pocket and layer opens in the normal Check tab and is checked on its own before it runs.</p></article>
+            <article class="page-card"><h3>Sizing for round stock</h3><p>Proportional sizing, plus an Exact mode for round workpieces.</p></article>
+            <article class="page-card"><h3>Outline and alignment passes</h3><p>A powered outline and a single-lap alignment pass for lining the head up with the piece.</p></article>
+            <article class="page-card"><h3>Presets that reopen as saved</h3><p>Presets and grids keep their settings when reopened, and reopening a job gives clear feedback.</p></article>
+            <article class="page-card"><h3>Fast travel over blank gaps</h3><p>Laser-off travel speeds up across blank gaps between marks, with braking checks in the job verifier.</p></article>
             <article class="page-card"><h3>Richer test and sample records</h3><p>Record material, surface preparation, row spacing, passes and result status alongside settings and photos. Separate commanded speed from a measured or inferred result.</p></article>
           </div>
-          <details class="studio-details"><summary>Verification and current limits</summary><div>
-            <p>The November 9 investigation recorded 77 offline checks. Later port-selection and return-speed updates have their own regression checks; those counts describe different revisions, not one combined test total.</p>
-            <p>The workshop’s live completion-time estimate has been reported to jump by hours. A replacement planned-time countdown and clearer sizing explanations are now prepared for review below; neither update is installed yet. Native loading of prepared samples, project-size presets and release of another idle Studio connection remain unfinished.</p>
-            <p>Recent workshop-build changes are described here separately from the public application-code reference. Offline checks do not establish a physical engraving result.</p>
+          <details class="studio-details"><summary>Verification and what’s next</summary><div>
+            <p>Installed workshop build: Laser Photo Studio 1.2.dev7. It passes 234 offline tests, and multi-layer jig runs are checked in a simulated runner before they reach the machine.</p>
+            <p>Next: a steadier time estimate. A planned-time countdown from the saved motion plan is ready for review below. Native loading of prepared samples and project-size presets are also next.</p>
+            <p>Recent workshop-build changes are described here separately from the public application-code reference.</p>
           </div></details>
         </div>
       </details>
@@ -297,21 +307,22 @@
       <details class="studio-details">
         <summary><h2 id="source-updates-title">Prepared updates and source reviews</h2></summary>
         <div class="studio-fold-content" id="source-updates">
-          <p>The next changes are written and checked offline. They are available for source review, with installation and physical validation still ahead.</p>
+          <p>These changes are written, checked offline and open for source review on the application repository.</p>
           <div class="page-grid">
             <article class="page-card"><h3>Clearer sizing and edge spacing</h3><p>Explain the physical piece and picture size separately. Show the picture box’s left, bottom, right and top clearances, flag artwork entering a masked margin, and identify a readout that is waiting for the preview to rebuild. This improves the sizing display without changing the engraving geometry.</p></article>
-            <article class="page-card"><h3>A stable planned-time countdown</h3><p>Replace the fluctuating progress-based correction with a countdown from the saved motion plan. Separate engraving, laser-off travel, dwell and overhead, with active and paused time shown independently. This is a planning estimate, not a calibrated physical completion forecast; reaching zero does not mean the controller has finished.</p></article>
-            <article class="page-card"><h3>Portrait and slate learning preserved</h3><p>Document why source texture, real reflections and the actual burn map matter. Keep photographed results separate from prepared settings. Regional lens inversion and mixed scan directions remain future work; this update records their requirements rather than adding those features.</p></article>
+            <article class="page-card"><h3>A stable planned-time countdown</h3><p>Replace the fluctuating progress-based correction with a countdown from the saved motion plan. Separate engraving, laser-off travel, dwell and overhead, with active and paused time shown independently. It counts down from the saved motion plan; comparisons with real runs come next.</p></article>
+            <article class="page-card"><h3>Portrait and slate learning preserved</h3><p>Document why source texture, real reflections and the actual burn map matter. Keep photographed results separate from prepared settings. Regional lens inversion and mixed scan directions are future work; this update records what they need.</p></article>
           </div>
           <details class="studio-details"><summary>Source review and verification status</summary><div>
-            <p>The four reviews below document the workshop controls and the follow-up changes described here. Installation and physical verification are tracked separately.</p>
+            <p>The source reviews below cover the workshop controls and the follow-up changes described here. One later update, a bounded, scrollable recovery window, is already merged.</p>
             <ul class="studio-facts">
               <li><a href="https://github.com/Tboy450/laser-photo-studio/pull/2">Workshop controls and repository update</a> — recovery, test tools, saved ports, sample records, return speed and HASK credits.</li>
               <li><a href="https://github.com/Tboy450/laser-photo-studio/pull/3">Portrait and slate learning record</a> — documentation and future comparison criteria.</li>
               <li><a href="https://github.com/Tboy450/laser-photo-studio/pull/4">Sizing explanations and four edge clearances</a> — checked with placement and saved-setup interface tests.</li>
               <li><a href="https://github.com/Tboy450/laser-photo-studio/pull/5">Stable planned-time estimate</a> — checked with offline timing, pause, resume and status-display tests.</li>
+              <li><a href="https://github.com/Tboy450/laser-photo-studio/pulls">All open updates</a> — including travel controls, tin finish records, the flush tin jig and operator controls.</li>
             </ul>
-            <p>Source review does not establish a physical engraving improvement. Prepared sample import, regional processing and repeatability checks remain separate work.</p>
+            <p>Prepared sample import, regional processing and repeatability checks are separate work still ahead.</p>
           </div></details>
         </div>
       </details>
@@ -352,16 +363,16 @@
         <summary><h2 id="next-title">Where the studio is being improved</h2></summary>
         <div class="studio-fold-content" id="next">
           <div class="page-grid">
-            <article class="page-card"><h3>Repeatable positioning</h3><p>Connect the digital origin and perimeter preview to a physical jig so the workpiece can be centered and registered consistently.</p></article>
+            <article class="page-card"><h3>Repeatable positioning</h3><p>The flush tin jig layout is now in the software. Next: check it against the physical jig so each workpiece is centered and registered consistently.</p></article>
             <article class="page-card"><h3>Better material records</h3><p>Keep the material, surface condition, focus, fixture, settings, passes, result photo and wipe/finish observations together.</p></article>
             <article class="page-card"><h3>Richer artwork preparation</h3><p>Continue improving masks, grayscale and dither treatment, linework and relief-style outputs for different engraving jobs.</p></article>
-            <article class="page-card"><h3>Clearer explanations and loading</h3><p>The sizing explanation and edge-clearance update is ready for review. Native loading of prepared projects with their complete settings and useful project-size presets remain next steps.</p></article>
-            <article class="page-card"><h3>Time estimates checked against real runs</h3><p>Review and install the prepared countdown, then compare its plan with matched physical runs. Faster laser-off returns are a separate implemented control; predicted savings are not measured run-time results.</p></article>
+            <article class="page-card"><h3>Clearer explanations and loading</h3><p>The sizing explanation and edge-clearance update is ready for review. Native loading of prepared projects with their complete settings and useful project-size presets are next.</p></article>
+            <article class="page-card"><h3>Time estimates checked against real runs</h3><p>Review and install the prepared countdown, then compare its plan with matched physical runs. Faster laser-off returns are already in place; their time savings will be measured on matched runs.</p></article>
             <article class="page-card"><h3>Wood-aware design</h3><p>Account for grain direction, surface ridges and unevenness when artwork is sized and prepared for wood.</p></article>
           </div>
           <article class="page-card" style="margin-top:18px">
             <h3>Material-response ladders are a studio-wide research objective</h3>
-            <p>A tighter ladder is not limited to the Red Hill tin. Laser Studio can use controlled power/speed or surface-response matrices to investigate separately identified materials, potentially including steel and titanium. Each material needs its own grade, surface/coating, thickness and suitability record; a result on one tin or metal must not be carried over as a universal preset.</p>
+            <p>A tighter ladder is not limited to the Red Hill tin. Laser Studio can use controlled power/speed or surface-response matrices to investigate separately identified materials, potentially including steel and titanium. Each material gets its own grade, surface/coating, thickness and suitability record, and each result stays with its own material rather than becoming a universal preset.</p>
           </article>
           <div class="page-links">
             <a class="btn primary" href="https://github.com/Tboy450/laser-photo-studio">View the application repository</a>
