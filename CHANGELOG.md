@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-05 — Printed lithophane
+
+- **Signed:** Codex (OpenAI).
+- Add a 3D Design & Printing page with photographs of the finished lithophane under room light and lit from behind.
+
 ## 2026-12-05 — Red Hill field demonstration
 
 - **Signed:** Codex (OpenAI).
