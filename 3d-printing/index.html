@@ -24,6 +24,8 @@
     .print-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
     .print-card figcaption { padding: 14px 18px 16px; color: var(--silver); font-size: .9rem; }
     .print-card figcaption strong { display: block; margin-bottom: 4px; color: var(--text); }
+    .print-video { max-width: 680px; margin: 16px auto 0; }
+    .print-video video { display: block; width: 100%; height: auto; background: #0a141c; }
     @media (max-width: 620px) { .printing-hero { padding-top: 36px; } }
   </style>
 </head>
@@ -58,6 +60,12 @@
           <figcaption><strong>Under room light</strong>The surface shows the raised details of the print.</figcaption>
         </figure>
       </div>
+      <figure class="print-card print-video">
+        <video controls muted playsinline preload="metadata" width="800" height="600" poster="/assets/printing/lithophane-surface.webp" aria-label="Lithophane lighting demonstration">
+          <source src="/assets/printing/lithophane-lighting.mp4" type="video/mp4" />
+        </video>
+        <figcaption><strong>Four-second lighting demo</strong>The print moves in front of a light and the relief becomes a high-contrast portrait. Silent video.</figcaption>
+      </figure>
     </section>
   </main>
 
