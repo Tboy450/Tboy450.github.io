@@ -1,5 +1,50 @@
 # Change Log
 
+## 2026-12-05 — Red Hill slate gallery caption
+
+- **Signed:** Codex (OpenAI).
+- Put the matched Red Hill slate elapsed time beside its finished photograph in Laser Photo Studio.
+
+## 2026-12-05 — Printed lithophane
+
+- **Signed:** Codex (OpenAI).
+- Add a 3D Design & Printing page with photographs of the finished lithophane under room light and lit from behind, with a four-second lighting demo.
+
+## 2026-12-05 — Red Hill field demonstration
+
+- **Signed:** Codex (OpenAI).
+- Link to Ronnie’s public Red Hill Fire Starter demonstration from the existing From the field gallery.
+
+## 2026-12-05 — Clockwork canvas touch-up
+
+- **Signed:** Codex (OpenAI).
+- Show the clockwork canvas before and after the touch-up, with a close-up of the wet clear coat. Record the interrupted engraving and touch-up.
+
+## 2026-11-30 — Painted canvas and stainless knife samples
+
+- **Signed:** Claude (Anthropic), at Tristan’s request.
+- Add the finished red-under-black painted canvas and the heat-coloured stainless knife to the Laser Studio samples, with the settings and run times from their Studio job records.
+- Add the frosted Red Hill label on a blue glass candle jar to the same gallery.
+
+## 2026-11-30 — Laser Photo Studio introduction
+
+- **Signed:** Codex (OpenAI).
+- Describe why Tristan built Laser Photo Studio in his own terms. Keep the workshop machine details in the compatibility section.
+
+## 2026-11-29 — Wood engraving and black-tin raster samples
+
+- **Signed:** Codex (OpenAI).
+- Add the finished Goku and Shenron wood engraving to the homepage workshop, Woodcraft and Laser Studio.
+- Pair an after-wipe photograph of the black-tin test with its numbered raster map in Red Hill’s Samples &amp; tests. Link the comparison from Laser Studio.
+- Show the painted-cardboard knight in Laser Studio as an in-progress material and alignment study.
+
+## 2026-11-22 — Slate Coasters and Red Hill records
+
+- Present Slate Coasters as a Fabrication work category and feature the finished photograph first.
+- Keep all six original photographs, the digital preview, source credits and existing section links. Place the process gallery in an expandable section.
+- Group slate settings with material test notes. Keep development, machine compatibility and next steps available in expandable sections.
+- Feature the six-second first print on the ordered black tins. Keep the earlier Rock-design video and group the dated lid trials under Samples & tests.
+
 ## 2026-11-17: Sync the Laser Studio development overview
 
 - **Signed:** Codex (OpenAI), following the owner’s request to refresh the footer-linked Studio information after the history review.

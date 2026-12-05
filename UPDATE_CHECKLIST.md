@@ -1,5 +1,11 @@
 # Tristan Boyd Hash · Projects - Website Update Checklist
 
+## Laser Photo Studio copy checks
+
+- [ ] When reusing an older branch, draft or layout, compare its Laser Photo Studio copy with current main before bringing it over. Preserve Tristan’s stated reason for building Studio: more control over engraving and clear explanations of what the settings do.
+- [ ] Keep compatibility wording in the machine section. The workshop U20 uses an auxiliary software interface for remote control. Verify the actual control path before adding claims about hardware, firmware or protocols.
+- [ ] Before merging a site update that touches this copy, check the introduction, presets, machine section and homepage Studio card for older wording that may have returned. After publishing, check those same sections at their public URLs.
+
 ## November 21–22 — Sample timing review
 
 - [x] Check the homepage workshop, Red Hill, Laser Photo Studio and Woodworking for timings already published beside physical samples. Preserve the 94 mm Red Hill slate duration, about 49 min 18 sec, and the existing approximate times for the first chapel-lid pass, second full-verse pass and the two finished Red Hill business cards.
@@ -23,7 +29,14 @@
 - [x] Record county ownership, the assessor’s 1950 field, earlier yearbooks and the free deed-index leads privately; no relocation or founding date inferred. Deed images and historical scanned indexes require separate access.
 - [ ] Establish the earlier chapel, original land donation, construction chronology and any relocation through actual church/deed records before expanding the public account.
 
-## November 17 — Artemis’s Place project identity
+## November 22 — Slate Coasters and Red Hill records
+
+- [x] Use Slate Coasters for the work category and keep Artemis’s Place as the artwork title. Retain the coaster route, photo sequence and existing Studio bookmarks.
+- [x] Put the first engraving on the ordered black tins in the Red Hill lead sample slot. Keep the November 16 Rock-design video in its dated record.
+- [x] Group the earlier Red Hill trials and link directly to the lead sample, coating comparisons, setup and run records. Distinguish the prepared November 15 DPI package from the later software-recorded follow-up.
+- [ ] Confirm the ordered tin’s exact job, stock, preparation, wipe stage and repeatability before adding settings or a duration to its caption.
+
+## November 17 — Coaster project identity
 
 - [x] Present Artemis’s Place as a custom coaster project with its own Fabrication card, project heading and links.
 - [x] Identify the first successful slate engraving as a milestone within that project and a material milestone for Laser Photo Studio. Preserve the photo record and existing URL.

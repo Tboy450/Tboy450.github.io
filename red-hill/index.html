@@ -12,8 +12,8 @@
     <meta property="og:title" content="Red Hill project · HASK development log" />
     <meta property="og:description" content="Red Hill product development and packaging research, including copper-tone, painted and prefinished tin comparisons." />
     <meta property="og:url" content="https://tboy450.github.io/red-hill/" />
-    <meta property="og:image" content="https://tboy450.github.io/assets/workshop/red-hill-rock-lid-20261116.webp" />
-    <meta property="og:image:alt" content="New Red Hill Rock-design tin with metallic cross and mountain artwork and lettering on a black face" />
+    <meta property="og:image" content="https://tboy450.github.io/assets/video/red-hill-first-black-tin-20261121-cover.webp" />
+    <meta property="og:image:alt" content="First ordered black tin with the engraved Red Hill Forest Products and Pine Salve design" />
     <link rel="stylesheet" href="../assets/site.css?v=logo-20261119" />
     <style>
       /* Red Hill touches, this page only: engraved serif type, cream-on-ink panel, brushed metal. */
@@ -221,8 +221,10 @@
       .latest-lid .split { align-items: center; }
       .gallery.coatings { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .gallery.coatings .g a { aspect-ratio: 4 / 3; }
+      .gallery.raster-samples { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 820px; }
+      .gallery.raster-samples .g a { aspect-ratio: 4 / 3; }
       .latest-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; }
-      @media (max-width: 620px) { .gallery.coatings { grid-template-columns: 1fr; } .latest-lid .vid { order: -1; } }
+      @media (max-width: 620px) { .gallery.coatings, .gallery.raster-samples { grid-template-columns: 1fr; } .latest-lid .vid { order: -1; } }
       .lb { padding: 0; border: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; overflow: visible; }
       .lb::backdrop { background: rgba(4, 7, 10, 0.88); }
       .lb img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; border-radius: 10px; }
@@ -330,7 +332,7 @@
       <header class="rh-hero">
         <div>
           <a class="btn" href="https://tboy450.github.io/">Back to projects</a>
-          <p class="sub">Red Hill project · HASK development log · Updated November 19, 2026</p>
+          <p class="sub">Red Hill project · HASK development log · Updated November 22, 2026</p>
           <h1>Red Hill <span>Product development, material research and packaging tests</span></h1>
           <p class="lede">Red Hill is one developing product project centered on pine-resin work. This page keeps its work together: field and material research, product presentation, and packaging and laser-marking experiments. The “Forest Products” wording on some pieces belongs to Red Hill, not a separate project. The business cards are finished; the tin lids remain development samples, and this log records what has been tested and what still needs work.</p>
           <dl class="facts">
@@ -340,7 +342,7 @@
             <div><dt>Software</dt><dd>Laser Photo Studio · HASK</dd></div>
           </dl>
         </div>
-        <figure class="latest-hero"><a href="#latest-lid"><img src="../assets/workshop/red-hill-rock-lid-20261116.webp" width="1170" height="1046" alt="New Red Hill tin: cross, mountains and crossed axes with The Lord Is My Rock lettering on a black face" /></a><figcaption><b>Latest physical sample · November 16.</b> <a href="#latest-lid">Watch the 12-second tin video</a> and see the painted-surface comparisons.</figcaption></figure>
+        <figure class="latest-hero"><a href="#latest-lid"><img src="../assets/video/red-hill-first-black-tin-20261121-cover.webp" width="640" height="640" alt="A hand holding the first ordered black tin, engraved with the Red Hill Forest Products design" /></a><figcaption><b>First print on the ordered black tins.</b> <a href="#latest-lid">Watch the six-second clip</a>.</figcaption></figure>
       </header>
 
       <div class="pine-rule" aria-hidden="true">
@@ -349,14 +351,14 @@
 
       <aside class="notice" aria-label="About these photos and finish tests">
         <div><strong>These lids document a series of material and finish tests, not a finished packaging specification.</strong>
-        <p>The newest sample and coating photos are now in <a href="#latest-lid">Lid tests</a>. A black face gives the new cross-and-axes design a different presentation; paint-marker and gloss trials show why surface preparation matters. Matte-black spray is the preferred appearance so far. Finish durability and repeatability are still being evaluated.</p></div>
+        <p>See the <a href="#latest-lid">first engraving on the ordered black tins</a> and the earlier <a href="#rock-design-tin">Rock-design tin</a>. The separate <a href="#coating-trials">painted-finish trials</a> show how surface preparation changed the appearance. Finish durability and repeatability are still being evaluated.</p></div>
       </aside>
 
       <nav class="tabs" aria-label="Case study sections" hidden>
-        <label class="mobile-section-select">Project section<select aria-label="Project section"><option value="overview">Overview</option><option value="lid-tests">Lid tests</option><option value="business-cards">Business cards</option><option value="from-the-field">From the field</option><option value="knowledge">History &amp; Industry</option><option value="working-with-hask">Working with HASK</option></select></label>
+        <label class="mobile-section-select">Project section<select aria-label="Project section"><option value="overview">Overview</option><option value="lid-tests">Samples &amp; tests</option><option value="business-cards">Business cards</option><option value="from-the-field">From the field</option><option value="knowledge">History &amp; Industry</option><option value="working-with-hask">Working with HASK</option></select></label>
         <div class="tablist" role="tablist">
           <a role="tab" id="tab-overview" href="#overview" aria-controls="overview">Overview</a>
-          <a role="tab" id="tab-lid-tests" href="#lid-tests" aria-controls="lid-tests">Lid tests</a>
+          <a role="tab" id="tab-lid-tests" href="#lid-tests" aria-controls="lid-tests">Samples &amp; tests</a>
           <a role="tab" id="tab-business-cards" href="#business-cards" aria-controls="business-cards">Business cards</a>
           <a role="tab" id="tab-from-the-field" href="#from-the-field" aria-controls="from-the-field">From the field</a>
           <a role="tab" id="tab-knowledge" href="#knowledge" aria-controls="knowledge">History &amp; Industry</a>
@@ -366,7 +368,7 @@
 
       <div class="tab-panel" id="overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="-1">
         <h2 class="panel-title">Overview</h2>
-        <div class="panel-intro"><p class="eyebrow">Current position</p><h2>Tin finishes, slate and the story behind the artwork</h2><p>The Rock-design tin, finish comparisons and newly completed square slate sample show the current progress. The chapel’s family and local roots now have their own history section. Lettering, wear and repeatability remain active development work.</p><div class="route-links"><a href="#red-hill-slate">Finished slate</a><a href="#local-roots">Church &amp; local roots</a><a href="#latest-lid">Watch the new tin</a><a href="#coating-trials">Compare finishes</a><a href="#phase-2">Current phase</a><a href="#checklist">Full checklist</a></div></div>
+        <div class="panel-intro"><p class="eyebrow">Current position</p><h2>Tin finishes, slate and the story behind the artwork</h2><p>The first engraving on the ordered black tins joins the earlier Rock-design sample, finish comparisons and square slate. The chapel’s family and local roots have their own history section. Lettering, wear and repeatability remain active development work.</p><div class="route-links"><a href="#latest-lid">First black-tin print</a><a href="#red-hill-slate">Finished slate</a><a href="#local-roots">Church &amp; local roots</a><a href="#coating-trials">Compare finishes</a><a href="#phase-2">Current phase</a><a href="#checklist">Full checklist</a></div></div>
 
 
       <details class="record-fold"><summary><span><b>Project scope</b><small>Materials, packaging, engraving and tooling</small></span></summary><div class="record-body"><section aria-labelledby="red-hill-scope">
@@ -408,7 +410,7 @@
         <div class="card-note" id="product-directions"><p class="eyebrow">Proposed product directions · under discussion</p><h3>Two routes for different kinds of work</h3><div class="grid2"><div><h4>Decorative or custom · “Gold Label” concept</h4><p>The slower darker-copper finish, and possible rose-gold-looking variants, could suit decorative or individually commissioned pieces. “Gold Label” is a proposed tier name, rather than a precious-metal composition or an available product range.</p></div><div><h4>Starter range · coloured tins</h4><p>Black, blue or green prefabricated tins with a stainless-looking engraved design are the proposed direction for a more practical starter range on the current equipment. Finish consistency and batch timing still need to be established.</p></div></div><p>These directions are being evaluated; no launch, price, guaranteed finish or production rate is claimed.</p></div>
         <div class="phase-heading"><h3 id="phase-2">Phase 2 · Finish refinement</h3><span class="phase-state active">Active · samples under evaluation</span></div>
         <ol class="phase-two">
-          <li><span class="when">01 / Physical sample documented · Nov 16</span><h4>New tin, clearer direction</h4><p>The Rock design and short rotating-tin video introduce the black-face direction. <a href="#latest-lid">See the new tin</a>.</p></li>
+          <li><span class="when">01 / Physical samples documented · Nov 16–21</span><h4>Two black-tin samples</h4><p>The <a href="#rock-design-tin">November 16 Rock design</a> shows one approach. The <a href="#latest-lid">first engraving on the ordered black tins</a> uses the separate Forest Products / Pine Salve design.</p></li>
           <li><span class="when">02 / Appearance compared · validation open</span><h4>Choose a repeatable surface</h4><p>Matte black is the reported preference. Marker streaking and the flawed gloss recoat are recorded; cure, adhesion and wear remain untested here. <a href="#coating-trials">Compare the finishes</a>.</p></li>
           <li><span class="when">03 / Planned</span><h4>Refine lettering and exposure</h4><p>Apply the text revision, close the sample-to-job gaps, and compare speed and surface preparation with controlled records.</p></li>
           <li><span class="when">04 / Planned</span><h4>Prove the finish before a batch</h4><p>Check wipe resistance and wear, settle the container route, then validate workholding and document a repeatable small batch.</p></li>
@@ -424,7 +426,7 @@
         <ul class="card-note" style="list-style:disc;padding-left:36px">
           <li><b>Reproduce the darker copper faster.</b> Use the current 24 mm/min result as the reference, then increase feed rate in controlled steps while holding the other relevant settings steady. Record the fastest setting that retains the same appearance, the run time, and whether the color survives wiping.</li>
           <li><b>Run the prepared three-strip comparison.</b> Use the prepared sanded-patch comparison as a separate surface condition; the exposed substrate remains unconfirmed, then compare it with the untouched area. Photograph and identify exactly what surface was exposed/prepared.</li>
-          <li><b>Develop the preferred black finish.</b> Build on the matte-black appearance, improve coating consistency and assess cure, adhesion and wear. Compare supplier-made black tins separately. <a href="#coating-trials">See the current painted samples</a>.</li>
+          <li><b>Compare two black finishes.</b> Check cure, adhesion and wear on the <a href="#coating-trials">painted samples</a>. Record the setup and cleanup for the <a href="#latest-lid">ordered black-tin sample</a> before comparing its finish and repeatability.</li>
           <li><b>Keep the wider ladder in Laser Studio.</b> Refined power/speed ladders are a general material-research objective, potentially including identified steel or titanium stock after its exact grade, coating and suitability are established. They are not all Red Hill tin tests. <a href="https://tboy450.github.io/laser-studio/">See the Laser Studio research workflow</a>.</li>
           <li><b>Keep the evidence connected.</b> Maintain dated test records with artwork, settings, before/after-wipe photographs and the status of each run.</li>
           <li>Continue the prepared one-direction lettering comparison on a fresh lid and complete the fit-coupon/jig checks when the packaging route is clearer.</li>
@@ -461,7 +463,7 @@
           <li class="next"><b>Planned</b> next, not started</li>
           <li class="deferred"><b>Parked</b> historical idea, not in the active direction</li>
         </ul>
-        <p class="tally"><span>25 done</span> · <span>7 prepared</span> · <span>2 reported · record pending</span> · <span>22 planned</span> · <span>1 parked</span></p>
+        <p class="tally"><span>27 done</span> · <span>7 prepared</span> · <span>2 reported · record pending</span> · <span>22 planned</span> · <span>1 parked</span></p>
         <div class="cl-grid">
           <div class="cl"><h3>Design and artwork</h3><ul>
             <li class="done">Chapel and full-verse art redrawn for a 45.72 mm (1.8 in) face</li>
@@ -482,18 +484,20 @@
             <li class="done">First two-tone lid: Matthew 6:25, a copper pass plus a fast pass</li>
             <li class="done">Forest Products lid, gold first; wiping showed the fast-pass dark is soot</li>
             <li class="done">Tone combo test: burn order, soot as a stencil and burn-in-place dots</li>
-            <li class="reported">Earlier darker-copper result reported; matching it to the new Rock-design media and complete settings remains open</li>
+            <li class="reported">Earlier darker-copper result reported; its link to the November 16 Rock-design sample and complete settings remains open</li>
             <li class="next">Repeat the copper target above the 24 mm/min reference to find the fastest repeatable feed that retains the color</li>
             <li class="prep">Three-strip sanded-lid comparison prepared and checked offline; not run, exposed substrate unconfirmed</li>
             <li class="prep">Seven-band DPI comparison prepared and checked offline; not run</li>
+            <li class="done">November 18 reflective-lid experiment and its separate eight-pass follow-up reached software-recorded completion; finish and cleanup still need to be matched</li>
             <li class="prep">Earlier 33 mm/min full-lid package prepared; separate from the later 24 mm/min run</li>
             <li class="done">24 mm/min full-lid trial reached software-recorded completion after interruptions; physical coverage and quality still require assessment</li>
             <li class="next">Inspect the 24 mm/min result and record registration, lettering and before/after-wipe observations</li>
             <li class="next">Modestly enlarge small lettering and open internal gaps/dot spacing, preserving wording; revision not yet applied</li>
-            <li class="done">Coating photos and new Rock-design tin video reviewed and presented; matte-black appearance preferred, coating performance still unverified</li>
+            <li class="done">Coating photos and November 16 Rock-design tin video documented; matte-black appearance preferred</li>
             <li class="next">Evaluate coating cure, adhesion, durability and suitability separately from reported appearance</li>
             <li class="next">Review proposed painting holder or weighted base; distinct from the engraving jig</li>
-            <li class="next">Evaluate supplier-made/pre-finished black tins as an alternative container</li>
+            <li class="done">First engraving on the ordered black tins documented in the <a href="#latest-lid">November 21 video</a></li>
+            <li class="next">Confirm stock, setup and cleanup for the first ordered black-tin sample and test repeatability</li>
             <li class="next">Photograph each new lid after wiping and label before/after-wipe views</li>
             <li class="next">One-direction scan on a fresh lid</li>
             <li class="deferred">Slow dark-tone build-up and sharper soot-stencil experiments from the earlier branch; not the current direction</li>
@@ -540,7 +544,34 @@
       </div>
 
       <div class="tab-panel" id="lid-tests" role="tabpanel" aria-labelledby="tab-lid-tests" tabindex="-1">
-        <h2 class="panel-title">Lid tests</h2><div class="panel-intro"><p class="eyebrow">Samples first, records when you need them</p><h2>Lid tests &amp; finish development</h2><p>Start with the latest physical sample, then open a comparison or dated record. Prepared and proposed tests keep their original status.</p><div class="route-links"><a href="#red-hill-slate">Square slate</a><a href="#latest-lid">Latest tin</a><a href="#coating-trials">Black finishes</a><a href="#settings">Settings</a><a href="#artwork">Foundation trials</a><a href="#line-dot-title">Line &amp; dot tests</a></div></div>
+        <h2 class="panel-title">Samples &amp; tests</h2><div class="panel-intro"><h2>Engraving samples and test records</h2><div class="route-links"><a href="#latest-lid">First black-tin print</a><a href="#black-tin-raster">Black-tin raster test</a><a href="#rock-design-tin">Rock-design video</a><a href="#red-hill-slate">Square slate</a><a href="#coating-trials">Black finishes</a><a href="#settings">Run records</a><a href="#earlier-lid-trials">Earlier lid trials</a><a href="#jig">Jig &amp; setup</a><a href="#line-dot-title">Line &amp; dot tests</a></div></div>
+
+      <section id="latest-lid" class="latest-lid" aria-labelledby="latest-lid-title">
+        <p class="eyebrow">Phase 2 · November 21, 2026</p>
+        <h2 id="latest-lid-title">First print on the ordered black tins</h2>
+        <div class="split">
+          <div class="prose">
+            <p>I engraved the Forest Products / Pine Salve design on the first tin from the new black batch. The clip shows the round black lid turning in the light, with the mountain outline, pine trees, lettering and crossed axes visible.</p>
+            <p>The exact engraving job, surface preparation and wipe stage are still being checked.</p>
+            <div class="latest-links"><a class="btn" href="#rock-design-tin">Earlier Rock-design tin</a><a class="btn" href="#coating-trials">Compare painted finishes</a></div>
+          </div>
+          <figure class="vid sample"><video controls muted playsinline preload="metadata" poster="../assets/video/red-hill-first-black-tin-20261121-poster.webp" width="540" height="960" aria-label="First ordered black tin with the Red Hill Forest Products lid turned in the light"><source src="../assets/video/red-hill-first-black-tin-20261121.mp4" type="video/mp4" /><a href="../assets/video/red-hill-first-black-tin-20261121.mp4">Open the black-tin video</a></video><figcaption><b>Forest Products / Pine Salve · November 21.</b> Six-second silent clip.</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="black-tin-raster" aria-labelledby="black-tin-raster-title">
+        <p class="eyebrow">Material test · November 28, 2026</p>
+        <h2 id="black-tin-raster-title">Black-tin raster test</h2>
+        <div class="prose">
+          <p>One black-coated lid, 88 planned swatch positions. The test varied power, engraving speed and row spacing. The run took about 19 min 26 sec from first recorded movement to controller idle.</p>
+          <p>The photograph shows the lid after wiping. Some planned positions are faint, and reflections change how the marks read. The map gives the planned locations and settings for comparison. The test leaves the finish and repeatability open.</p>
+          <p><a href="../assets/workshop/black-tin-raster-numbered-map.webp">Open the full-size numbered raster map</a></p>
+        </div>
+        <div class="gallery raster-samples">
+          <figure class="g fit dark sample"><a href="../assets/workshop/black-tin-raster-after-wipe.webp" data-lb><img src="../assets/workshop/black-tin-raster-after-wipe.webp" width="1080" height="1000" loading="lazy" alt="After-wipe photo of a round black tin lid with rows of small, unevenly visible raster swatches" /></a><figcaption><b>After wiping.</b> Photograph of the physical test lid.</figcaption></figure>
+          <figure class="g fit dark"><a href="../assets/workshop/black-tin-raster-numbered-map.webp" data-lb><img src="../assets/workshop/black-tin-raster-numbered-map.webp" width="2470" height="1430" loading="lazy" alt="Numbered diagram of 88 planned test positions, with a reference table for power, speed and row spacing" /></a><figcaption><b>Numbered raster map.</b> Planned swatch positions and settings.</figcaption></figure>
+        </div>
+      </section>
 
       <section id="red-hill-slate" aria-labelledby="red-hill-slate-title">
         <p class="eyebrow">Physical engraving · November 17, 2026</p>
@@ -549,26 +580,28 @@
           <div class="prose"><p>The church, pine branches, salve tin and large Red Hill title have now been engraved onto a square slate sample. The finished photograph shows the main lettering and ornament holding together at a larger scale than the tin lids.</p>
           <p>The 94 mm design ran in about <strong>49 minutes 18 seconds</strong>, according to the completed job’s runner record. It marked in one direction at 3,500 mm/min, with a separate 6,000 mm/min laser-off return between rows. Faster returns reduce travel time without raising the engraving feed.</p>
           <p>The lower Psalm 67:6 verse is present but thin against the textured ribbon. The next artwork refinement is larger, bolder verse lettering and clearer sizing/border guidance. Cleanup or oiling has not been confirmed for this photograph.</p>
-          <p>This is a separate Red Hill design and run from the <a href="https://tboy450.github.io/laser-studio/#slate-coasters">Artemis’s Place Coaster Project</a>. Its timing does not establish the earlier coaster’s runtime.</p>
+          <p>This is a separate Red Hill design and run from the <a href="https://tboy450.github.io/laser-studio/#slate-coasters">portrait coaster in Slate Coasters</a>. Its timing does not establish the earlier coaster’s runtime.</p>
           <details><summary>Recorded setup and timing</summary><p>94 × 94 mm artwork on a 100 mm square setup with 3 mm margins; 50% power, 3,500 mm/min engraving, 6,000 mm/min laser-off row return, 0.10 mm pitch, forward scan, one pass, Stucki dots and Negative on. These are the matched run’s settings, rather than a general recipe for slate.</p><p>The runner records 2957.8 seconds overall; the first-motion-to-Idle interval is 2955.234 seconds. The original planner estimated 55 minutes 27 seconds. A later frame-cleanup candidate is prepared but has not been engraved; its estimate is not another completed result.</p></details>
           </div>
           <figure class="g sample"><a href="../assets/workshop/red-hill-slate-finished-20261117.webp" data-lb><img src="../assets/workshop/red-hill-slate-finished-20261117-t.webp" width="700" height="525" loading="lazy" alt="Actual finished Red Hill Pine Salve square slate engraving held in hand, with chapel, pine branches and a thin lower verse" /></a><figcaption><b>Finished square slate · November 17.</b> Actual handheld photograph. Large titles and ornament read clearly; the lower verse remains a refinement target.</figcaption></figure>
         </div>
       </section>
 
-      <section id="latest-lid" class="latest-lid" aria-labelledby="latest-lid-title">
-        <p class="eyebrow">Phase 2 · Latest progress · November 16, 2026</p>
+      <details class="record-fold"><summary><span><b>Earlier Rock-design tin</b><small>November 16 · 12-second video and close-up</small></span></summary><div class="record-body">
+      <section id="rock-design-tin" aria-labelledby="rock-design-tin-title">
+        <p class="eyebrow">Phase 2 · November 16, 2026</p>
+        <h2 id="rock-design-tin-title">Rock-design tin, in the light</h2>
         <div class="split">
           <div class="prose">
-            <h2 id="latest-lid-title">The new tin, in the light</h2>
             <p>The new Red Hill design pairs a cross on a rocky base with mountains, pines and crossed axes and “The Lord Is My Rock · Psalm 18:2”. The short video shows the actual tin turning in the light: the artwork shifts from pale metal to a warmer gold appearance against the black face.</p>
-            <p>This is the latest tin sample, following the earlier chapel and two-tone trials. The larger name and illustration are visible; the small lettering and its internal gaps remain the next detail to refine.</p>
+            <p>This sample followed the chapel and two-tone trials. The larger name and illustration are visible. The small lettering and its internal gaps remain the next detail to refine.</p>
             <p>The coating trials below explain the current preference for a matte-black surface. Appearance is the progress shown here; wipe resistance, wear and a repeatable production process still need testing.</p>
-            <div class="latest-links"><a class="btn" href="#coating-trials">Compare the painted samples</a><a class="btn" href="../assets/workshop/red-hill-rock-lid-20261116.webp" data-lb>Open the close-up photo</a></div>
+            <div class="latest-links"><a class="btn" href="#coating-trials">Compare the painted samples</a><a class="btn" href="../assets/workshop/red-hill-rock-lid-20261116.webp">Open the close-up photo</a></div>
           </div>
-          <figure class="vid sample"><video controls muted playsinline preload="none" poster="../assets/video/red-hill-rock-tin-20261116-poster.webp" width="540" height="960" aria-label="New Red Hill Rock-design tin turned in the light"><source src="../assets/video/red-hill-rock-tin-20261116.mp4" type="video/mp4" /></video><figcaption><b>New Rock-design tin · November 16.</b> 12 seconds, silent. Changing reflections show the surface and lettering from several angles.</figcaption></figure>
+          <figure class="vid sample"><video controls muted playsinline preload="none" poster="../assets/video/red-hill-rock-tin-20261116-poster.webp" width="540" height="960" aria-label="Earlier Red Hill Rock-design tin turned in the light"><source src="../assets/video/red-hill-rock-tin-20261116.mp4" type="video/mp4" /></video><figcaption><b>Rock-design tin · November 16.</b> 12 seconds, silent. Changing reflections show the surface and lettering from several angles.</figcaption></figure>
         </div>
       </section>
+      </div></details>
 
       <details class="record-fold" data-record="coating-title"><summary><span><b>Compare the three black finishes</b><small>Matte appearance preferred · durability checks open</small></span></summary><div class="record-body">
 <section id="coating-trials" aria-labelledby="coating-title">
@@ -588,7 +621,7 @@
 <section aria-labelledby="settings">
         <p class="eyebrow">Settings and results</p>
         <h2 id="settings">Run history and sample records</h2>
-        <p>The recorded runs below use the settings preserved in the test history. The latest video and coating photos appear above. Visual tones vary with light; matching that sample to the earlier darker-copper report and complete machine settings remains open.</p>
+        <p>The runs below use the settings preserved in the test history. The ordered black-tin sample and the earlier Rock-design video have separate entries above. The job and settings for the ordered sample are still being checked.</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Run</th><th>Date</th><th>Power and speed</th><th>Mode and time</th><th>What it showed</th></tr></thead>
@@ -620,12 +653,13 @@
           <tbody>
             <tr><td>Three bottom-line samples</td><td>Prepared, not run</td><td>Compare a sanded patch with the untouched area. Identify the exposed substrate before interpreting a result; no aluminum identity is established.</td></tr>
             <tr><td>Painted tin finish</td><td>Photos reviewed; performance checks open</td><td>Matte-black appearance preferred over the marker and flawed gloss attempts. Cure, adhesion, durability and repeatability remain separate checks.</td></tr>
-            <tr><td>Prefinished black tins</td><td>Candidate container</td><td>Compare supplier-made black tins as a packaging route rather than assuming a black laser finish must be created on bare reflective tin.</td></tr>
+            <tr><td>Prefinished black tins</td><td>First print documented</td><td>The <a href="#latest-lid">November 21 video</a> shows the first engraving on the ordered black tins. Confirm the exact stock, run, preparation and cleanup before comparing durability and repeatability.</td></tr>
           </tbody>
         </table></div>
       </section>
 </div></details>
 
+      <details class="record-fold" id="earlier-lid-trials"><summary><span><b>Earlier lid trials</b><small>November 7–16 · artwork, engraving, recovery and fixture design</small></span></summary><div class="record-body">
       <details class="record-fold" data-record="artwork"><summary><span><b>01 · Artwork</b><small>November 7–8 · engraving preparation</small></span></summary><div class="record-body">
 <section aria-labelledby="artwork">
         <p class="eyebrow">Phase 1 · Checkpoint 1</p>
@@ -783,12 +817,15 @@
       </section>
 </div></details>
 
-      <details class="record-fold" data-record="line-dot-title"><summary><span><b>Line and dot tests</b><small>Completed observations, prepared DPI job and proposed clusters</small></span></summary><div class="record-body">
+      </div></details>
+
+      <details class="record-fold" data-record="line-dot-title"><summary><span><b>Line and dot tests</b><small>November 15 plan and later recorded follow-ups</small></span></summary><div class="record-body">
 <section id="line-dot-test-plan" aria-labelledby="line-dot-title">
         <p class="eyebrow">Test record and follow-ups · November 15, 2026</p>
         <h2 id="line-dot-title">Line and dot tests: results and next questions</h2>
         <p>The illustration separates completed line and stationary-dot tests from follow-up work. Saved telemetry and timing suggest an apparent low-speed floor near 23.6 mm/min; this is an inference, not an independent measurement of physical motion. The controller cause and thermal explanations remain unconfirmed.</p>
-        <p>The seven-band DPI job is prepared and checked offline, with no recorded run. Dot clusters are proposed, with no job built. The separate sanded-lid comparison is also unrun and does not replace the DPI test.</p>
+        <p>The November 15 seven-band DPI package was prepared and checked offline. Dot clusters and the sanded-lid comparison remain separate follow-ups.</p>
+        <p>November 18 software records show completion of a separate 14-pass reflective-lid experiment and an eight-pass follow-up with seven DPI patches and a repeated star. The physical finish and cleanup still need to be matched to those records.</p>
         <div class="gallery">
           <figure class="g pano fit diagram"><a href="../assets/workshop/red-hill-line-dot-tests-v2-20261115.png" data-lb><img src="../assets/workshop/red-hill-line-dot-tests-v2-20261115.png" width="2400" height="2010" loading="lazy" decoding="async" alt="Four-panel record: completed line tests and telemetry-inferred speed floor; completed stationary-dot tests; seven-band DPI job prepared but not run; dot clusters proposed but not built" /></a><figcaption><b>Completed tests and follow-up plans · Nov 15.</b> The top panels record completed tests; the lower panels show prepared and proposed work. The separate sanded-lid plan has no recorded run.</figcaption></figure>
         </div>
@@ -836,6 +873,11 @@
           <details class="field-film record-fold"><summary><img src="../assets/video/red-hill-field-pines-poster.webp" alt="" loading="lazy" /><span><b>The pines · Nov 8–9.</b><small>Open video and field notes</small></span></summary><div class="record-body"><figure class="vid"><video controls muted playsinline preload="none" poster="../assets/video/red-hill-field-pines-poster.webp" width="540" height="960" aria-label="Video: tall pines among fall color, then a thinned pine stand under blue sky"><source src="../assets/video/red-hill-field-pines.mp4" type="video/mp4" /></video><figcaption><b>The pines · Nov 8–9.</b> The kind of stand the resin comes from. 28 s, muted.</figcaption></figure></div></details>
         </div>
         <p class="note">Field footage: the Red Hill founder. Edited for the web, with the sound removed.</p>
+        <section aria-labelledby="red-hill-fire-starter">
+          <h3 id="red-hill-fire-starter">Red Hill Fire Starter field demonstration</h3>
+          <p>Ronnie shared this 47-second demonstration on TikTok as @tailo380.</p>
+          <a class="btn" href="https://www.tiktok.com/@tailo380/video/7715551137922813214">Watch on TikTok</a>
+        </section>
       </section>
       </div>
 
@@ -864,7 +906,7 @@
             <article class="card-note"><span class="when">Founder’s recollection · family land</span><h4>A family connection</h4><p>The founder recalls family land given for the church, family settlement in the late 1920s and a church built in “37”. The land donation and construction date have not yet been independently verified.</p></article>
             <article class="card-note"><span class="when">Contemporary record · 1996</span><h4>A glimpse of community life</h4><p>An August 2, 1996 newspaper notice announces a service at the Church of God at Red Hill with Rev. Harry Hudson officiating. It is a dated record of the named church and one minister’s role in that event. <a href="https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9608/960802/08020055.htm">Roanoke Times · Virginia Tech archive</a>.</p></article>
           </div>
-          <details><summary>Family, preachers and the next historical chapter</summary><p>Further research is tracing the people who donated land, worked in the church and carried its community forward, including possible Civil-War-era family connections. Names, relationships and service histories will be added when the relevant family and historical records can be connected.</p></details>
+          <details><summary>Family, preachers and the next historical chapter</summary><p>Further research is tracing the people who donated land, worked in the church and carried its community forward. Names, relationships and service histories will be added when the relevant family and historical records can be connected.</p></details>
           <h3>Boones Mill: the wider setting</h3>
           <div class="heritage-thread regional-thread">
             <article class="card-note"><span class="stat">1786</span><h4>A mill and an agricultural community</h4><p>The town developed around the Boon family’s mill. Farming and later wood-based industries shaped the surrounding economy.</p></article>
