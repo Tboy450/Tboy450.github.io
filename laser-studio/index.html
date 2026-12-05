@@ -66,6 +66,10 @@
     .studio-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:16px; }
     .studio-gallery figure { margin:0; padding:12px; border:1px solid var(--line); border-radius:14px; background:var(--panel); }
     .studio-gallery img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; }
+    .clockwork-study { margin-top:32px; scroll-margin-top:24px; }
+    .clockwork-study h3 { margin:0 0 8px; }
+    .clockwork-study p { max-width:74ch; margin:0 0 16px; color:var(--silver); }
+    .clockwork-study .studio-gallery img, .clockwork-study video { display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:contain; border-radius:8px; background:#070d13; }
     h2[id] { scroll-margin-top:24px; }
     @media(max-width:760px) { .studio-slate { grid-template-columns:1fr; } .studio-preview { max-width:440px; width:100%; justify-self:center; } .studio-gallery { grid-template-columns:1fr; } }
     @media(max-width:620px) { section[aria-labelledby="latest-development"] .page-grid { grid-template-columns:1fr; } }
@@ -246,6 +250,27 @@
         <figure><a href="/red-hill/#latest-lid"><img src="/assets/workshop/red-hill-rock-lid-20261116-t.webp" width="640" height="572" loading="lazy" alt="Latest Red Hill Rock-design tin sample" /></a><figcaption><strong>Red Hill tin trials</strong>Fine lettering, slow-feed tests, finish comparisons and documented revisions.</figcaption></figure>
         <figure><a href="/red-hill/#red-hill-slate"><img src="/assets/workshop/red-hill-slate-finished-20261117-t.webp" width="700" height="525" loading="lazy" alt="Finished Red Hill square slate with chapel, pine branches and engraved title" /></a><figcaption><strong>Red Hill square slate</strong>A separate 94 mm design with a recorded 49 min 17.8 sec run. Main lettering reads clearly; the lower verse remains a refinement target.</figcaption></figure>
       </div>
+      <article id="clockwork-canvas" class="clockwork-study" aria-labelledby="clockwork-canvas-title">
+        <h3 id="clockwork-canvas-title">Clockwork landscape on canvas</h3>
+        <p>The main engraving on this 9 × 12 in canvas stopped at 67.25%. A separate touch-up targeted the three circled areas and stopped before completion. The after photo and video show the clear gloss coat while it was still wet.</p>
+        <div class="studio-gallery">
+          <figure>
+            <a href="/assets/workshop/clockwork-canvas-before-touchup.webp"><img src="/assets/workshop/clockwork-canvas-before-touchup.webp" width="960" height="1280" loading="lazy" alt="Blue clockwork landscape after the interrupted engraving, with three areas outlined in red for touch-up" /></a>
+            <figcaption><strong>Before touch-up</strong>The circled areas mark the figure by the hourglass, the hexagon on the wave clock and the staircase along the right edge.</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/workshop/clockwork-canvas-after-touchup-wet-coat.webp"><img src="/assets/workshop/clockwork-canvas-after-touchup-wet-coat.webp" width="960" height="1280" loading="lazy" alt="The clockwork landscape after touch-up, with light reflecting off the still-wet clear coat" /></a>
+            <figcaption><strong>After touch-up · wet clear coat</strong>Reflections from the wet finish are visible across the lower portion of the canvas.</figcaption>
+          </figure>
+          <figure>
+            <video controls muted playsinline preload="none" poster="/assets/workshop/clockwork-canvas-after-touchup-wet-coat.webp" width="540" height="720" aria-label="Close-up video of reflections moving across the wet clear coat on the clockwork canvas">
+              <source src="/assets/video/clockwork-canvas-wet-coat-20261203.mp4" type="video/mp4" />
+              <a href="/assets/video/clockwork-canvas-wet-coat-20261203.mp4">Open the clockwork canvas video</a>
+            </video>
+            <figcaption><strong>Wet finish in moving light</strong>A short, silent close-up shows how the reflection shifts with viewing angle.</figcaption>
+          </figure>
+        </div>
+      </article>
     </section>
 
     <section class="page-section studio-fold" aria-labelledby="latest-development-title">

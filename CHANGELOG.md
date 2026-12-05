@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-05 — Clockwork canvas touch-up
+
+- **Signed:** Codex (OpenAI).
+- Show the clockwork canvas before and after the touch-up, with a close-up of the wet clear coat. Record the interrupted engraving and touch-up.
+
 ## 2026-11-30 — Painted canvas and stainless knife samples
 
 - **Signed:** Claude (Anthropic), at Tristan’s request.
