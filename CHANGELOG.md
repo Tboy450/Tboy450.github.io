@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-05 — Red Hill field demonstration
+
+- **Signed:** Codex (OpenAI).
+- Link to Ronnie’s public Red Hill Fire Starter demonstration from the existing From the field gallery.
+
 ## 2026-12-05 — Clockwork canvas touch-up
 
 - **Signed:** Codex (OpenAI).
