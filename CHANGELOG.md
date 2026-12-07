@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-06 — Black-tin raster comparisons
+
+- **Signed:** Codex (OpenAI).
+- Lead with the final wiped lid and show both raster runs and the combined comparison. Record the silver-like appearance and the verified November 29 settings.
+
 ## 2026-12-05 — Printed lithophane
 
 - **Signed:** Codex (OpenAI).
