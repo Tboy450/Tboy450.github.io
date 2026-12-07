@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-06 — Assets & Environments Lab navigation
+
+- **Signed:** Codex (OpenAI).
+- Link the public Assets & Environments Lab from the homepage header.
+
 ## 2026-12-05 — Printed lithophane
 
 - **Signed:** Codex (OpenAI).
