@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-09 — Illustrated Red Hill process
+
+- **Signed:** Codex (OpenAI).
+- Show four photos from the December 6 batch, from screened resin in the pot through filling the jars.
+
 ## 2026-12-09 — Red Hill pine resin process
 
 - **Signed:** Codex (OpenAI).
