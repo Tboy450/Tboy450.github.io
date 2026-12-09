@@ -3,7 +3,7 @@
 ## 2026-12-09 — Illustrated Red Hill process
 
 - **Signed:** Codex (OpenAI).
-- Show four photos from the December 6 batch, from screened resin in the pot through filling the jars.
+- Show four photos from the December 6 batch, from screened resin in the pot through filling the jars. Show how resin-soaked cheesecloth was reused in the Fire Starter trial.
 
 ## 2026-12-09 — Red Hill pine resin process
 
