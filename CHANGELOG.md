@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-09 — Red Hill pine resin process
+
+- **Signed:** Codex (OpenAI).
+- Document the December 6 resin batch through filling in From the field.
+
 ## 2026-12-06 — Assets & Environments Lab navigation
 
 - **Signed:** Codex (OpenAI).
