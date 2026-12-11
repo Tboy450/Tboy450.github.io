@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-11 — KingQuad 700 bracket fabrication
+
+- **Signed:** Codex (OpenAI).
+- Show the reference bracket, CAD iteration, printed prototype and fit tab on 3D Design & Printing.
+
 ## 2026-12-11 — Four-sided glass engraving
 
 - **Signed:** Codex (OpenAI).
