@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-11 — Four-sided glass engraving
+
+- **Signed:** Codex (OpenAI).
+- Add one photo of each face of the finished scripture jar to Laser Studio’s workshop samples: Calvary, Jesus Walking on Water, Cross and pines, and Psalm 19:1.
+
 ## 2026-12-09 — Illustrated Red Hill process
 
 - **Signed:** Codex (OpenAI).
