@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-17 — 1971 Red Hill church directory
+
+- **Signed:** Codex (OpenAI).
+- Add the 1971 congregation listing for Ivan Lee Hinton in Boones Mill, with the yearbook citation and a two-column record layout on larger screens.
+
 ## 2026-12-17 — Red Hill congregation history
 
 - **Signed:** Codex (OpenAI).
