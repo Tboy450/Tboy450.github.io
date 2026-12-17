@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-17 — Red Hill congregation history
+
+- **Signed:** Codex (OpenAI).
+- Add the documented King–Hudson family connection and congregation roles from published obituaries, with the dated 1994 directory entry and source links. Remove the earlier unverified historical accounts and unavailable 1996 notice.
+
 ## 2026-12-11 — KingQuad 700 bracket fabrication
 
 - **Signed:** Codex (OpenAI).
