@@ -4,11 +4,168 @@
 <style>
 :root{color-scheme:light;--ink:#182b23;--green:#214b3c;--gold:#f2cb7e;--paper:#f6f3e8;--rule:#c3cbbb}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:clamp(12px,4vw,42px)}header{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:12px;background:#172f2a;color:#fff8e4;border-radius:8px;padding:clamp(18px,5vw,44px);overflow:hidden}h1,h2{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2.7rem,7vw,5.5rem);margin:.12em 0 .2em}h2{font-size:clamp(1.85rem,4vw,2.65rem);margin:.2em 0 .45em}p{margin:.45rem 0 .8rem}.tag,.step{text-transform:uppercase;letter-spacing:.12em;font-size:.86rem;font-weight:750}.tag{color:var(--gold)}.hero svg{width:100%;height:auto;display:block}.lead{max-width:43ch}section{border-top:1px solid var(--rule);margin-top:34px;padding-top:25px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}.card{background:#fffdf5;border:1px solid var(--rule);border-radius:6px;padding:14px 16px}.card strong{display:block;font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.1;color:var(--green)}.card span{display:block;margin-top:6px}.bars{display:grid;gap:12px;margin:18px 0}.bar b{display:block}.track{height:9px;background:#dce3d7;border-radius:5px;margin-top:4px}.fill{height:100%;display:block;background:var(--green);border-radius:5px}.amber{background:#8e5a15}.note{padding:13px 16px;border-left:4px solid #9b691f;background:#faedcb}.source{border-top:1px solid var(--rule);padding-top:16px;margin-top:24px;color:#314a40}a{color:#154f3d;text-underline-offset:2px}ol{padding-left:1.45em}li{margin:.35em 0}@media(max-width:580px){header{grid-template-columns:1fr}.hero{max-width:260px;justify-self:end}.grid{gap:8px}.card{padding:12px}}@media print{main{padding:0}header{color:#172f2a;background:#fff}.tag{color:#573800}section{break-inside:avoid}}
-.corrections{background:#f0e8cf;border:1px solid #cbb988;border-radius:8px;padding:clamp(14px,3vw,26px)}.revision{background:#fffdf5;border:1px solid var(--rule);border-radius:6px;padding:12px 16px}.revision h3{margin:0 0 .45rem;color:var(--green);font:700 1.2rem Georgia,serif}.revision p:last-child{margin-bottom:0}@media(max-width:640px){.corrections .grid{grid-template-columns:1fr}}@media print{.corrections{break-inside:auto}.revision{break-inside:avoid}}</style></head>
+.corrections{background:#f0e8cf;border:1px solid #cbb988;border-radius:8px;padding:clamp(14px,3vw,26px)}.revision{background:#fffdf5;border:1px solid var(--rule);border-radius:6px;padding:12px 16px}.revision h3{margin:0 0 .45rem;color:var(--green);font:700 1.2rem Georgia,serif}.revision p:last-child{margin-bottom:0}@media(max-width:640px){.corrections .grid{grid-template-columns:1fr}}@media print{.corrections{break-inside:auto}.revision{break-inside:avoid}}
+main{max-width:1000px}
+header{padding:clamp(18px,4vw,36px)}
+h1{font-size:clamp(2.55rem,6.7vw,4.9rem)}
+.lead{font-size:1.06rem;line-height:1.47}
+.tag,.step{font-size:.78rem}
+.step{color:#49654d}
+header .tag{color:#f2cb7e}
+.nums,table,.metric,output{font-variant-numeric:tabular-nums}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 26px}
+nav a{flex:1 1 auto;text-align:center;background:#e2e8db;color:var(--green);border-radius:6px;text-decoration:none;font-size:.94rem;font-weight:700;padding:10px 12px}
+nav a:hover,nav a:focus-visible{background:#cbdac9}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #9b691f;outline-offset:3px}
+#supply{margin:0;border:0;padding:0}
+section{scroll-margin-top:14px}
+h3{margin:1.2rem 0 .4rem;font-size:1.2rem;line-height:1.3}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.metric{color:#fffdf0;background:var(--green);border-radius:9px;padding:clamp(12px,2.3vw,22px);position:relative;overflow:hidden;line-height:1.35}
+.metric h3{font-size:1.02rem;margin:0;font-weight:600}
+.metric b{font-size:clamp(2.1rem,6vw,3.9rem);line-height:1.1;font-family:Georgia,serif;color:var(--gold);display:inline-block}
+.metric .unit{font-weight:650;display:inline-block;margin-left:5px}
+.metric small{display:block;font-size:.93rem;margin-top:6px;border-top:1px solid #ffffff44;padding-top:9px}
+.metric svg{position:absolute;top:14px;right:14px;width:72px;color:#f5d493}
+.key{margin:.4rem 0;font-size:.95rem;color:#345145}
+table{width:100%;border-spacing:0;font-size:1rem;background:#fffdf6;border:1px solid var(--rule);border-radius:8px;overflow:hidden;line-height:1.36}
+th,td{padding:12px 15px;text-align:right;border-bottom:1px solid #d7dccf}
+th:first-child,td:first-child{text-align:left}
+thead{color:#233f32;background:#dce5d8}
+tbody tr:last-child>*{border:0}
+tbody tr:last-child{background:#f9e9c5}
+td{font-weight:650}
+th small{font-weight:500;display:block}
+.sharebar{display:flex;height:20px;gap:3px;margin:14px 0 7px}
+.sharebar i{display:block;background:#286044;border-radius:4px 0 0 4px}
+.sharebar i+i{background:repeating-linear-gradient(60deg,#c08430,#c08430 5px,#dfa64c 5px,#dfa64c 10px);border-radius:0 4px 4px 0}
+.bsplit{display:flex;justify-content:space-between;font-weight:700;line-height:1.3;gap:10px}
+.bsplit span:last-child{color:#754608;text-align:right}
+.examples{padding:clamp(14px,3vw,24px);background:#fffdf6;border:1px solid var(--rule);border-radius:9px;margin:16px 0}
+.examples h3{margin:0 0 5px}
+.details,details{margin:16px 0}
+summary{cursor:pointer;color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.risk{background:#173f33;color:#f9f6e8;border-radius:9px;padding:clamp(15px,3vw,26px)}
+.risk h3{margin:0;color:#f7d494}
+.risk p{margin:.4rem 0 .95rem}
+.risk input{width:100%;accent-color:#f2cb7e;cursor:pointer;margin:4px 0;height:32px}
+.risk input:focus-visible,.risk button:focus-visible{outline-color:white}
+.risk label{font-weight:650;display:block}
+.risk output{color:#ffdf99;font-size:1.16rem}
+.risk .pair{margin:16px 0 10px;border-top:1px solid #ffffff50;padding-top:12px}
+.risk strong{font-family:Georgia,serif;font-size:clamp(1.7rem,5.5vw,3.05rem);color:#ffdf99;display:block;line-height:1.25}
+.risk .pair span{font-size:.95rem;line-height:1.32;display:block}
+.risk .pair div+div{border-left:1px solid #ffffff55;padding-left:14px}
+.choices{display:flex;gap:7px}
+.choices button{flex:1;background:#245646;color:white;border:1px solid #779887;padding:9px 0;font:inherit;font-size:.9rem;font-weight:600;border-radius:5px;cursor:pointer}
+.choices [aria-pressed=true]{background:#f7d494;color:#142e25}
+.choices button:hover{border-color:white}
+#result{margin:6px 0 0}
+.callout{border-left:4px solid #508362;background:#e2e9da;padding:14px 18px}
+#field .step{color:#74491e}
+footer{font-size:.92rem}
+@media(max-width:780px){.metric svg{width:44px;top:10px;right:10px}.metric h3{max-width:75%}}
+@media(max-width:620px){.metric svg{display:none}.metric h3{max-width:none;font-size:.96rem}.metric .unit{margin-left:2px;font-size:.92rem}.metric small{font-size:.84rem}.pair{gap:8px}.hero{max-width:160px}header{position:relative;display:block}header h1{font-size:2.65rem;position:relative;z-index:1}.tag{font-size:.68rem}.hero{position:absolute;right:-15px;top:52px;width:39%;opacity:.87}.lead{position:relative;font-size:1rem;z-index:1;max-width:none;margin-bottom:0}.lead,.tag{line-height:1.4}nav a{font-size:.85rem;padding:10px 6px}th,td{padding:11px 7px}table{font-size:.91rem}.bsplit{font-size:.91rem}.grid{grid-template-columns:1fr}.choices button{font-size:.85rem}.card strong{font-size:1.65rem}}
+@media(max-width:400px){.hero{width:30%;right:-6px}.metric b{display:block}.metric .unit{margin:0}.metric h3{font-size:.87rem}nav{gap:5px}nav a{font-size:.81rem}header h1{font-size:2.35rem}table{font-size:.84rem}th,td{padding:10px 6px}}
+@media print{body{font-size:10pt;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}section{break-inside:auto}nav,.choices,input[type=range]{display:none}.pair,.examples,table,.risk,.revision{break-inside:avoid}h2,h3{break-after:avoid}header{background:#172f2a;color:#fff8e4}.hero{max-width:190px}#downside,#field{break-before:page}.metric svg{display:none}.metric b{font-size:2rem}}
+.cost{margin:12px 0 4px;padding:14px 16px;border:1px solid var(--rule);border-radius:8px;background:#fffdf6}
+.cost label{display:block;margin:10px 0 4px}.cost input{font:inherit;width:100%;max-width:220px;border:1px solid var(--green);border-radius:4px;padding:6px 8px}.cost p{font-weight:600;margin:.6rem 0 0}
+@media(max-width:360px){.hero{display:none}}
+</style></head>
 <body><main>
-<header><div><div class="tag">Red Hill Forest Products · Review draft</div><h1>Field &amp;<br>sales check</h1><p class="lead">Can the same crew install and collect? What does the sales model require in the field and in the shop?</p></div>
+<header><div><div class="tag">Red Hill Forest Products · Planning review</div><h1>Field &amp;<br>sales check</h1><p class="lead">What one delivery would take and how much cash we could lose if sales fall short.</p></div>
 <div class="hero"><svg viewBox="0 0 400 260" role="img" aria-label="Illustration of pine ridges and a resin drop at dusk" xmlns="http://www.w3.org/2000/svg"><circle cx="282" cy="75" r="43" fill="#f2cb7e"/><path d="M0 144 86 72 137 105 181 80 294 146 355 106 400 142V260H0Z" fill="#769185"/><path d="M0 172 75 121 116 155 185 101 277 171 340 140 400 173V260H0Z" fill="#456d60"/><path d="M0 211Q96 165 179 206T400 205V260H0Z" fill="#254c40"/><g fill="#101f1b"><path d="M47 123 17 182h15l-22 29h30v31h14v-31h30l-22-29h15z"/><path d="M99 141 74 189h12l-18 24h26v25h10v-25h26l-18-24h12z"/><path d="M349 126 318 190h15l-22 32h31v26h14v-26h31l-22-32h15z"/><path d="M304 161 284 202h11l-17 23h21v22h10v-22h24l-17-23h11z"/></g><path d="M200 145c-12 21-24 32-24 47a24 24 0 0 0 48 0c0-15-12-26-24-47Z" fill="#edbd66" stroke="#172f2a" stroke-width="4"/><path d="M186 191q-1 10 8 15" fill="none" stroke="#fff2c8" stroke-width="3" stroke-linecap="round"/></svg></div></header>
-<section class="corrections" aria-labelledby="corrections"><div class="step">Start here · The independent double-check</div><h2 id="corrections">What the review corrected</h2><p>The short answer: <strong>the same crew can install and collect on separate visits.</strong> The original one-month timeline isn’t supported for 40,000–60,000 trees. The cited study is from the <strong>University of Florida (UF/IFAS)</strong>, not Florida State University.</p>
+<nav aria-label="Jump to a check"><a href="#supply">Barrel counts</a><a href="#downside">Downside</a><a href="#field">Field &amp; sales</a></nav>
+<section id="supply" aria-labelledby="supply-title">
+<div class="step">Supply · One delivery</div>
+<h2 id="supply-title">How many barrels would it take?</h2>
+<p>Start with <strong>550–600 lb of raw resin per barrel</strong>, excluding the container. If filtering removes 5%, that leaves 522.5–570 lb usable. The 5% buffer is a planning assumption. Actual loss still needs weighing.</p>
+<div class="pair">
+<div class="metric"><h3>25 oz per store</h3><b>26–29</b> <span class="unit">barrels</span><svg viewBox="0 0 76 92" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14v64c0 14 58 14 58 0V14"/><ellipse cx="38" cy="14" rx="29" ry="9"/><ellipse cx="50" cy="13" rx="5" ry="2"/><path d="M9 31C18 41 58 41 67 31M9 36C18 46 58 46 67 36M9 58C18 68 58 68 67 58M9 63C18 73 58 73 67 63"/><path d="M38 43q-12 14 0 15q12-1 0-15" fill="currentColor" stroke="none"/></svg><small>About 14,798 lb of filtered resin needed</small></div>
+<div class="metric"><h3>50 oz per store</h3><b>52–57</b> <span class="unit">barrels</span><svg viewBox="0 0 76 92" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14v64c0 14 58 14 58 0V14"/><ellipse cx="38" cy="14" rx="29" ry="9"/><ellipse cx="50" cy="13" rx="5" ry="2"/><path d="M9 31C18 41 58 41 67 31M9 36C18 46 58 46 67 36M9 58C18 68 58 68 67 58M9 63C18 73 58 73 67 63"/><path d="M38 43q-12 14 0 15q12-1 0-15" fill="currentColor" stroke="none"/></svg><small>About 29,596 lb of filtered resin needed</small></div>
+</div>
+<p class="key">Both examples assume one delivery to 36,747 stores, all resin purchased and no further production loss. The ounces are finished product by weight. The store count is hypothetical.</p>
+<h3>What if more gets filtered out?</h3>
+<p>At 30–40% loss, lower-grade resin takes <strong>36–45 barrels</strong> for the smaller delivery or <strong>71–90</strong> for the larger one. The lower count uses 600 lb per barrel and the higher count uses 550 lb.</p>
+<table aria-label="Whole barrels by filtering loss and finished weight per store">
+<thead><tr><th scope="col">Loss</th><th scope="col">Usable lb<small>per barrel</small></th><th scope="col">25 oz<small>per store</small></th><th scope="col">50 oz<small>per store</small></th></tr></thead>
+<tbody>
+<tr><th scope="row">5%</th><td>522.5–570</td><td>26–29</td><td>52–57</td></tr>
+<tr><th scope="row">20%</th><td>440–480</td><td>31–34</td><td>62–68</td></tr>
+<tr><th scope="row">30%</th><td>385–420</td><td>36–39</td><td>71–77</td></tr>
+<tr><th scope="row">40%</th><td>330–360</td><td>42–45</td><td>83–90</td></tr>
+</tbody></table>
+<div class="examples">
+<h3>Inside a 550 lb barrel at 40% loss</h3>
+<div class="sharebar" aria-hidden="true"><i style="width:60%"></i><i style="width:40%"></i></div>
+<div class="bsplit"><span>330 lb usable</span><span>220 lb removed</span></div>
+<p>At that yield, 44 barrels give 14,520 lb. That falls about 278 lb short of the smaller delivery. <strong>It takes 45 barrels for 25 oz per store or 90 for 50 oz.</strong></p>
+<p class="key">This is the highest barrel count in the table. A lighter fill, poorer recovery or extra production loss could raise it further.</p>
+</div>
+<details><summary>Why the earlier estimate changed</summary>
+<p>The original example assumed 450 lb of usable resin per barrel. That gives 33 or 66 barrels. At 450 lb raw and 80% recovery, those counts rise to 42 and 83. The new estimate starts with 550–600 lb <strong>before</strong> filtering. The comparison depends on how much usable resin remains.</p>
+<p>A 5% purchasing buffer means multiplying the target by 1.05. Losing 5% of the input means dividing by 0.95. The two methods happen to round to the same barrel counts here. Use one allowance for each actual loss. The 30–40% figures describe a separate lower-grade case.</p>
+<p>Use the filtered resin required for the order, subtract usable stock already on hand, then divide by the usable pounds per barrel. Round up at the end. These estimates assume no additional mixing or filling loss and give no credit for byproducts.</p>
+</details>
+</section>
+<section id="downside" aria-labelledby="risk-title">
+<div class="step">Sales · Downside check</div>
+<h2 id="risk-title">What could we lose?</h2>
+<p><strong>With no paid sales, receipts are $0.</strong> If nothing can be recovered, every dollar already spent or still owed for the run is at risk. A dollar figure for the maximum loss needs the actual costs and commitments.</p>
+<div class="risk">
+<h3>Try a run of 100 one-ounce tins</h3>
+<p>Assume $6 collected per paid tin and no cash from the others. Move the slider to see how much the whole run can cost before it loses money.</p>
+<label for="paid">Tins paid for &nbsp; <output id="quantity" for="paid">50 of 100</output></label>
+<input id="paid" type="range" min="0" max="100" step="1" value="50" aria-describedby="result">
+<div class="choices" aria-label="Example quantities">
+<button type="button" data-n="0" aria-pressed="false">None</button><button type="button" data-n="25" aria-pressed="false">25</button><button type="button" data-n="50" aria-pressed="true">50</button><button type="button" data-n="100" aria-pressed="false">All 100</button>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<div class="pair"><div><strong id="cash">$300</strong><span>Cash collected</span></div><div><strong id="ceiling">$3.00</strong><span>Break-even cost per tin made</span></div></div>
+<p id="result">If the whole run costs more than $300, the difference is a loss.</p>
+</div></div>
+<details class="cost"><summary>Check a cost for your own 100-tin run</summary>
+<label for="spend">Total cost to make and sell all 100 tins ($)</label>
+<input id="spend" type="number" min="0" max="1000000" step="0.01" inputmode="decimal" autocomplete="off" placeholder="Total cost in dollars">
+<p id="balance" aria-live="polite">Enter a cost, then change the paid quantity above to compare outcomes.</p>
+<small>Calculated on this page. Nothing is sent or saved.</small></details>
+<p class="key">Include materials, labor, tins, displays, engraving, freight, fees, returns and the run’s share of overhead. Count all 100 tins made, even if only some earn revenue.</p>
+<h3>What that means at full scale</h3>
+<p>At 25 oz per store, one delivery would take <strong>918,675 one-ounce tins</strong>. If all are made in advance, these are the limits on spending at $6 wholesale.</p>
+<table aria-label="Cash collected and maximum all-in spending to break even, 25 ounce delivery">
+<thead><tr><th scope="col">Share paid</th><th scope="col">Cash collected</th><th scope="col">Cost limit<small>per tin made</small></th></tr></thead>
+<tbody><tr><th scope="row">100%</th><td>$5,512,050</td><td>$6.00</td></tr>
+<tr><th scope="row">50%</th><td>$2,756,025</td><td>$3.00</td></tr>
+<tr><th scope="row">0%</th><td>$0</td><td>$0.00</td></tr></tbody>
+</table>
+<p class="key">The percentages apply to the total invoice value. Check when the buyer pays and who bears the cost of returns. Store sell-through only affects this calculation if the payment terms depend on it.</p>
+<p class="callout"><strong>Before buying in bulk</strong>, weigh a sample of each grade before and after filtering. Time and cost one 25-tin display. At $6 per tin, a fully paid display brings in $150. Compare that with the complete cost and confirm the order before scaling up.</p>
+</section>
+<script>
+(function(){
+  const select = id => document.getElementById(id);
+  const slider = select('paid');
+  const buttons = document.querySelectorAll('[data-n]');
+  function render(){
+    const n = Number(slider.value), cash = n * 6;
+    select('quantity').textContent = n + ' of 100';
+    select('cash').textContent = '$' + cash;
+    select('ceiling').textContent = '$' + (cash/100).toFixed(2);
+    select('result').textContent = n ? 'If the whole run costs more than $' + cash + ', the difference is a loss.' : 'With no receipts or recoverable value, the full cost of the run is a loss.';
+    const amount = select('spend'), cents = Math.round(amount.valueAsNumber*100);
+    const money = c => (c/100).toLocaleString('en-US',{style:'currency',currency:'USD'});
+    const delta = cash*100 - cents, needed = Math.ceil(cents/600);
+    const status = delta < 0 ? money(-delta)+' loss' : delta > 0 ? money(delta)+' left after costs' : 'Break-even';
+    select('balance').textContent = amount.validity.badInput || !amount.validity.valid ? 'Use a cost between $0 and $1,000,000 with up to two decimals.' : amount.value === '' ? 'Enter a cost, then change the paid quantity above to compare outcomes.' : status+' at '+n+' paid. '+(needed>100 ? 'Even 100 paid tins would fall short at $6 each.' : needed===0 ? 'No costs entered for this run.' : 'To cover costs, collect payment on at least '+needed+(needed===1?' tin.':' tins.'));
+    for (const b of buttons) b.setAttribute('aria-pressed',String(Number(b.dataset.n) === n));
+  }
+  select('spend').addEventListener('input',render);
+  slider.addEventListener('input',render);
+  for (const b of buttons) b.addEventListener('click',()=>{slider.value = b.dataset.n;render()});
+  render();
+})();
+</script>
+<section id="field" class="corrections" aria-labelledby="corrections"><div class="step">Start here · The independent double-check</div><h2 id="corrections">What the review corrected</h2><p>The short answer: <strong>the same crew can install and collect on separate visits.</strong> The original one-month timeline isn’t supported for 40,000–60,000 trees. The cited study is from the <strong>University of Florida (UF/IFAS)</strong>, not Florida State University.</p>
 <div class="grid">
 <div class="revision"><h3>01 · Field speed and staffing</h3><p><b>Original basis:</b> 80–90 trees per hour from the UF/IFAS video. Even at that rate, two staffed rigs imply roughly 28–47 workdays for 40,000–60,000 trees, not a general one-month schedule.</p><p><b>Use for planning:</b> 61 trees per hour per staffed rig, the published three-hole study rate. For 40,000 trees: 82 installation days with one rig or 41 with two; 29 more for one three-person crew to collect later. With one crew doing both, that is 111 scheduled workdays at 40,000 trees, plus the wait between visits. Across 40,000–60,000 trees, one rig and one pickup crew need 82–123 install days plus 29–43 pickup days; two rigs or two pickup crews respectively bring those to 41–62 and 15–22 days.</p></div>
 <div class="revision"><h3>02 · Resin and acreage</h3><p><b>Original basis:</b> 3 lb of filtered resin per tree gave roughly 24.5 and 49.1 acres in the worksheets. Keeping the model inputs consistent gives 24.7 and 49.3 acres before allowing for lower yield. Collected resin is not the same as usable, filtered resin.</p><p><b>Use for planning:</b> Published treated slash pine trial averages were 2.34 and 3.29 lb <em>collected</em> per tree. At an illustrative 80% filtering recovery, the scenarios shift to about 28–40 and 56–79 active acres. Neither range is a local yield guarantee. At the original 50 oz and 36,755-outlet assumptions, the review recalculated about 29,603 lb of filtered resin before mixing losses, not the 29,451 lb shown in the worksheet.</p></div>
