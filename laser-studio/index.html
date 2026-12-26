@@ -77,6 +77,11 @@
     .camera-study { margin:20px 0 32px; scroll-margin-top:24px; }
     .camera-study h3 { margin:0 0 8px; }
     .camera-study p { max-width:74ch; margin:0 0 16px; color:var(--silver); }
+    .camera-study .camera-plan { padding: 18px 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+    .camera-plan h4 { margin: 0 0 8px; }
+    .camera-plan ol { padding-left: 1.4em; margin: 0; }
+    .camera-plan li + li { margin-top: .4em; }
+    .camera-study .studio-details img { display: block; width: 100%; height: auto; }
     .camera-study .studio-gallery { margin-bottom:16px; }
     .camera-study .studio-gallery img { object-fit:contain; background:#070d13; }
     h2[id] { scroll-margin-top:24px; }
@@ -228,6 +233,7 @@
           <tr><td>Pine wood</td><td><span class="badge live">Physical samples recorded</span></td><td>Layered photo shading, lettering and outline examples are documented from physical plank tests.</td></tr>
           <tr><td>Black anodized aluminum</td><td><span class="badge live">Physical samples recorded</span></td><td>Dot-pattern engraving is documented on card samples.</td></tr>
           <tr><td>Coated steel lids</td><td><span class="badge live">Line test recorded</span></td><td>A vector-line setting is recorded for decorative marks; it is not a photo-engraving recipe.</td></tr>
+          <tr><td>Black-coated tin</td><td><span class="badge live">Physical samples recorded</span></td><td><a href="/red-hill/#black-tin-raster">Two raster tests on one lid</a>: the <a href="/red-hill/#black-tin-first-test">first test</a> covered 88 positions, the <a href="/red-hill/#black-tin-second-test">second</a> added 27 swatches on untouched coating, and <a href="/red-hill/#black-tin-combined">both together</a> show 73 visible swatches with their settings. A <a href="/red-hill/#nine-tin-run">nine-lid run</a> followed on December 25.</td></tr>
           <tr><td>Reflective tin</td><td><span class="badge dev">Project testing</span></td><td>Red Hill records the tin-specific ladder, wipe findings, a newer darker-copper result and comparisons against paint and prefinished black tins.</td></tr>
           <tr><td>Raw slate</td><td><span class="badge live">Physical samples documented</span></td><td><a href="#slate-coasters">Artemis’s Place</a> records the first successful slate coaster; its exact run mapping remains open. A separate <a href="/red-hill/#red-hill-slate">94 mm Red Hill square slate</a> has a matched completed job and finished photograph, with about 49 minutes 18 seconds runner elapsed.</td></tr>
           <tr><td>Other materials</td><td><span class="badge">Starting point / experimental</span></td><td>These remain test candidates until a result is established on this machine.</td></tr>
@@ -251,24 +257,44 @@
       <h2 id="physical-samples">The samples that shaped the software</h2>
       <article id="camera-line-up" class="camera-study" aria-labelledby="camera-line-up-title">
         <h3 id="camera-line-up-title">Camera line-up for a nine-tin jig</h3>
-        <p>Tested December 25 on nine Red Hill tins. A GoPro MAX filmed the bed while the laser traced each tin’s image circle at 1% power. The frames were stacked into one line, the laser head was taken out, and the angled view was flattened so each tin’s offset could be read in millimeters.</p>
-        <p>The camera picture runs 0.48 seconds behind the laser, about 12 mm of travel at tracing speed, so that delay is taken out before measuring. It only affects measuring. The laser never uses the camera while it prints, so the delay can’t move a burn. The line-up reads to about 0.5 mm side to side and about 1 mm front to back, so front to back still gets a check by eye. The final placement was set by eye, and all nine tins were engraved in one run.</p>
+        <p>On December 25, 2026, I used a GoPro MAX and separate analysis scripts to check nine lid positions before engraving. A 1% laser dot traced each design’s perimeter. Correcting the angled view let me compare the circles with the lid edges in millimeters.</p>
+        <p>The camera angle limited placement estimates to about 0.5 mm side to side and 1 mm or more front to back. I made the final adjustments by eye with Studio’s perimeter check. The job used my positions.</p>
         <div class="studio-gallery">
           <figure>
             <a href="/assets/workshop/nine-tin-camera-trace-20261225.webp"><img src="/assets/workshop/nine-tin-camera-trace-20261225.webp" width="1072" height="713" loading="lazy" alt="Camera view of nine black tins with the glowing path of a low-power laser dot traced around each lid" /></a>
-            <figcaption><strong>The dot draws, the camera watches</strong>1,744 frames from a 93-second trace, stacked into one line.</figcaption>
+            <figcaption><strong>The dot draws, the camera watches</strong>The viewer recorded 1,845 frames in 97.8 seconds, including 1,744 during the 93.1-second trace. The stack highlights the dot’s path.</figcaption>
           </figure>
           <figure>
             <a href="/assets/workshop/nine-tin-camera-delay-20261225.webp"><img src="/assets/workshop/nine-tin-camera-delay-20261225.webp" width="624" height="425" loading="lazy" alt="Close-up of the laser head over a tin, with a green circle on the visible blue dot and a red circle where the controller reports the laser to be" /></a>
-            <figcaption><strong>Half a second late</strong>Red is where the laser last said it was. Green is where it was 0.48 seconds earlier, which matches the dot.</figcaption>
+            <figcaption><strong>Matching the dot to the head</strong>Red shows the reported head position. Green marks its position 0.48 seconds earlier, aligned with the visible dot.</figcaption>
           </figure>
           <figure>
             <a href="/red-hill/#nine-tin-run"><img src="/assets/workshop/red-hill-nine-tins-20261225-t.webp" width="720" height="540" loading="lazy" alt="Nine engraved black Red Hill tin lids in three rows on a wooden board" /></a>
-            <figcaption><strong>How they came out</strong>100% power, 250 mm/min, lines 0.15 mm apart. See the Red Hill run.</figcaption>
+            <figcaption><strong>How they came out</strong>100% power, 250 mm/min, lines 0.15 mm apart. <a href="/red-hill/#nine-tin-run">See the finished Red Hill lids</a>.</figcaption>
           </figure>
         </div>
-        <p>Proposed next: a Camera check button in the jig window. Studio would trace the tins, show the pictures and suggest a move for each tin, and nothing changes until you choose. It isn’t built yet.</p>
-        <p><a href="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp">Open the full illustration: how it was made and the proposed Studio steps</a></p>
+        <p>To match frames to head reports, I applied a 0.44-second offset plus a 0.04-second adjustment from the fit. At 25 mm/s, that 0.48-second delay corresponds to 12 mm of travel. It affects measuring only and can’t move a burn: the laser never uses the camera while it prints.</p>
+        <details class="studio-details" id="camera-illustration">
+          <summary>View the 13-step camera study</summary>
+          <div>
+            <p>The illustration follows the trace through measurement, corrections and the finished lids. The yellow panel sketches one possible jig check.</p>
+            <a href="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp"><img src="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp" width="1200" height="11873" loading="lazy" alt="Thirteen illustrated stages of the nine-lid alignment study, with trace photos, timing correction, viewing-angle limits, the finished batch and a proposed camera check" /></a>
+          </div>
+        </details>
+        <p><a href="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp">Open the full-size illustration</a></p>
+        <div class="camera-plan" id="camera-plan">
+          <h4>Proposed Studio workflow</h4>
+          <p>These seven features are proposed for a future version. The operator would decide whether to use each suggested adjustment.</p>
+          <ol>
+            <li>Offer an optional camera view in Studio.</li>
+            <li>Calibrate the view to the laser bed using the 1% dot.</li>
+            <li>Trace each position in the jig, show each lid and suggest individual corrections.</li>
+            <li>Monitor the workpiece during engraving.</li>
+            <li>Show a photo comparison before resuming, with the operator free to continue.</li>
+            <li>Detect an irregular workpiece and trace its outline with the dot.</li>
+            <li>Save that outline and constrain engraving to its boundary.</li>
+          </ol>
+        </div>
       </article>
       <article id="four-sided-glass-jar" class="glass-jar-study" aria-labelledby="four-sided-glass-jar-title">
         <h3 id="four-sided-glass-jar-title">Four-sided scripture jar</h3>
@@ -297,11 +323,11 @@
         <figure id="blue-glass-jar"><a href="/assets/workshop/red-hill-blue-glass-jar-20261130.webp"><img src="/assets/workshop/red-hill-blue-glass-jar-20261130.webp" width="960" height="1280" loading="lazy" alt="Red Hill Forest Products Pine Salve oval label frosted into a cobalt-blue glass candle jar" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Frosted label on blue glass</strong>An 81 × 63.5 mm Red Hill oval on a bare cobalt-blue jar, run flat on the bed: Stucki dots at 0.1 mm, 100% power, 1,000 mm/min, about 52 minutes. The laser frosts the glass so the lettering stays clear blue.</figcaption></figure>
         <figure id="stainless-knife-colours"><a href="/assets/workshop/ghostface-stainless-knife-colours-20261130.webp"><img src="/assets/workshop/ghostface-stainless-knife-colours-20261130.webp" width="1200" height="900" loading="lazy" alt="Stainless chef’s knife engraved with a masked figure over waves in bronze, purple and blue heat colours" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Heat colours on a stainless knife</strong>A 155 × 35 mm design with no ink or coating. A very slow pass (Floyd 0.1 mm, 100% power, 24 mm/min, about 6 h 50 min) oxidises the steel into colours that shift with the light.</figcaption></figure>
         <figure><a href="/woodworking/#goku-shenron-wood"><img src="/assets/workshop/goku-shenron-wood-engraving.webp" width="1110" height="1225" loading="lazy" alt="Finished wood engraving of Goku beneath the dragon Shenron" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Dragon Ball Z wood engraving</strong>Goku and Shenron on an 8 × 10 in board, with the finished piece shown in Woodcraft.</figcaption></figure>
-        <figure><a href="/red-hill/#black-tin-raster"><img src="/assets/workshop/black-tin-raster-follow-up-after-wipe.webp" width="1080" height="1080" loading="lazy" alt="Black-coated tin lid after both raster tests, wiped, with bright swatches at the top" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Black-tin raster tests</strong>Two tests on one lid, with 73 visible swatches and their settings on Red Hill.</figcaption></figure>
+        <figure><a href="/red-hill/#black-tin-raster"><img src="/assets/workshop/black-tin-raster-follow-up-after-wipe.webp" width="1080" height="1080" loading="lazy" alt="Wiped black lid with bright upper swatches from the second run and darker original rows below" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Black-tin raster tests</strong>The first test, the second test and both together, with settings, in <a href="/red-hill/#black-tin-raster">Red Hill’s test record</a>.</figcaption></figure>
         <figure id="painted-cardboard-knight"><a href="/assets/workshop/painted-cardboard-knight.webp"><img src="/assets/workshop/painted-cardboard-knight.webp" width="972" height="1220" loading="lazy" alt="Armored knight marked in warm tones across a dark painted cardboard panel" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Knight on painted cardboard</strong>A coating and alignment study in progress. The board may have shifted on a later pass.</figcaption></figure>
         <figure><a href="/woodworking/"><img src="/assets/workshop/north-pole-plank.webp" width="800" height="600" loading="lazy" alt="North Pole artwork engraved on a pine plank" /></a><figcaption><strong>Layered pine engraving</strong>Wood shading, lettering and grain response informed the image treatment.</figcaption></figure>
         <figure><a href="/red-hill/#cards"><img src="/assets/workshop/red-hill-business-card.webp" width="800" height="600" loading="lazy" alt="Red Hill artwork engraved on a black anodized business card" /></a><figcaption><strong>Anodized cards</strong>Dot patterns, light-on-dark artwork and placement on small parts.</figcaption></figure>
-        <figure><a href="/red-hill/#latest-lid"><img src="/assets/workshop/red-hill-rock-lid-20261116-t.webp" width="640" height="572" loading="lazy" alt="Latest Red Hill Rock-design tin sample" /></a><figcaption><strong>Red Hill tin trials</strong>Fine lettering, slow-feed tests, finish comparisons and documented revisions.</figcaption></figure>
+        <figure><a href="/red-hill/#rock-design-tin"><img src="/assets/workshop/red-hill-rock-lid-20261116-t.webp" width="640" height="572" loading="lazy" alt="Red Hill Rock-design tin sample" /></a><figcaption><strong>Red Hill tin trials</strong>Fine lettering, slow-feed tests, finish comparisons and documented revisions.</figcaption></figure>
         <figure><a href="/red-hill/#red-hill-slate"><img src="/assets/workshop/red-hill-slate-finished-20261117-t.webp" width="700" height="525" loading="lazy" alt="Finished Red Hill square slate with chapel, pine branches and engraved title" /></a><figcaption><strong>Red Hill square slate</strong>A separate 94 mm design with a recorded 49 min 17.8 sec run. Main lettering reads clearly; the lower verse remains a refinement target.</figcaption></figure>
       </div>
       <article id="clockwork-canvas" class="clockwork-study" aria-labelledby="clockwork-canvas-title">
