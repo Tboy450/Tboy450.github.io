@@ -74,6 +74,11 @@
     .glass-jar-study h3 { margin:0 0 8px; }
     .glass-jar-study p { max-width:74ch; margin:0 0 16px; color:var(--silver); }
     .glass-jar-study .studio-gallery img { aspect-ratio:3/4; object-fit:contain; background:#070d13; }
+    .camera-study { margin:20px 0 32px; scroll-margin-top:24px; }
+    .camera-study h3 { margin:0 0 8px; }
+    .camera-study p { max-width:74ch; margin:0 0 16px; color:var(--silver); }
+    .camera-study .studio-gallery { margin-bottom:16px; }
+    .camera-study .studio-gallery img { object-fit:contain; background:#070d13; }
     h2[id] { scroll-margin-top:24px; }
     @media(max-width:760px) { .studio-slate { grid-template-columns:1fr; } .studio-preview { max-width:440px; width:100%; justify-self:center; } .studio-gallery { grid-template-columns:1fr; } }
     @media(max-width:620px) { section[aria-labelledby="latest-development"] .page-grid { grid-template-columns:1fr; } }
@@ -128,6 +133,7 @@
     <nav class="page-links studio-nav" aria-label="Laser Studio sections">
       <a class="btn" href="#software">Explore the software</a>
       <a class="btn" href="#physical-samples">Workshop samples</a>
+      <a class="btn" href="#camera-line-up">Camera line-up</a>
       <a class="btn" href="#four-sided-glass-jar">Four-sided glass jar</a>
       <a class="btn" href="#latest-development">Development updates</a>
       <a class="btn" href="#machine">Machine compatibility</a>
@@ -243,6 +249,27 @@
     <section class="page-section" aria-labelledby="physical-samples">
       <p class="eyebrow">Work already made</p>
       <h2 id="physical-samples">The samples that shaped the software</h2>
+      <article id="camera-line-up" class="camera-study" aria-labelledby="camera-line-up-title">
+        <h3 id="camera-line-up-title">Camera line-up for a nine-tin jig</h3>
+        <p>Tested December 25 on nine Red Hill tins. A GoPro MAX filmed the bed while the laser traced each tin’s image circle at 1% power. The frames were stacked into one line, the laser head was taken out, and the angled view was flattened so each tin’s offset could be read in millimeters.</p>
+        <p>The camera picture runs 0.48 seconds behind the laser, about 12 mm of travel at tracing speed, so that delay is taken out before measuring. The line-up reads to about 0.5 mm side to side and about 1 mm front to back, so front to back still gets a check by eye. The final placement was set by eye, and all nine tins were engraved in one run.</p>
+        <div class="studio-gallery">
+          <figure>
+            <a href="/assets/workshop/nine-tin-camera-trace-20261225.webp"><img src="/assets/workshop/nine-tin-camera-trace-20261225.webp" width="1072" height="713" loading="lazy" alt="Camera view of nine black tins with the glowing path of a low-power laser dot traced around each lid" /></a>
+            <figcaption><strong>The dot draws, the camera watches</strong>About 1,750 frames from a 93-second trace, stacked into one line.</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/workshop/nine-tin-camera-delay-20261225.webp"><img src="/assets/workshop/nine-tin-camera-delay-20261225.webp" width="624" height="425" loading="lazy" alt="Close-up of the laser head over a tin, with a green circle on the visible blue dot and a red circle where the controller reports the laser to be" /></a>
+            <figcaption><strong>Half a second late</strong>Red is where the laser reports it is. Green is where it was 0.48 seconds earlier, which matches the dot.</figcaption>
+          </figure>
+          <figure>
+            <a href="/red-hill/#nine-tin-run"><img src="/assets/workshop/red-hill-nine-tins-20261225-t.webp" width="720" height="540" loading="lazy" alt="Nine engraved black Red Hill tin lids in three rows on a wooden board" /></a>
+            <figcaption><strong>How they came out</strong>100% power, 250 mm/min, lines 0.15 mm apart. See the Red Hill run.</figcaption>
+          </figure>
+        </div>
+        <p>Next: a Camera check button in the jig window. Studio would trace the tins, show the pictures and suggest a move for each tin, and nothing changes until you choose. It isn’t built yet.</p>
+        <p><a href="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp">Open the full illustration: all 13 steps and the Studio plan</a></p>
+      </article>
       <article id="four-sided-glass-jar" class="glass-jar-study" aria-labelledby="four-sided-glass-jar-title">
         <h3 id="four-sided-glass-jar-title">Four-sided scripture jar</h3>
         <p>Four designs engraved on one square glass jar. Each face was aligned and engraved separately in Laser Photo Studio.</p>
