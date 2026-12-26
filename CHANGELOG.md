@@ -1,5 +1,11 @@
 # Change Log
 
+## 2026-12-25 — Black-tin raster tests and nine-lid alignment study
+
+- **Signed:** Codex (OpenAI) and Claude (Anthropic).
+- Show the black-tin tests in three parts: both tests together with the best swatches from each, the original 88-position test with its photo and map, and the 27-swatch second test. Include settings for all 73 visible swatches.
+- Add the nine-lid batch, the corrected 13-step camera illustration and the proposed seven-step Studio workflow.
+
 ## 2026-12-17 — 1971 Red Hill church directory
 
 - **Signed:** Codex (OpenAI).
