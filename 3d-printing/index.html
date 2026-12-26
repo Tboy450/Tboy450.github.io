@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>3D Design &amp; Printing · HASK</title>
+  <meta name="description" content="HASK 3D fabrication examples, including a printed portrait lithophane and a Suzuki KingQuad 700 headlight bracket prototype." />
+  <meta name="theme-color" content="#070d13" />
+  <link rel="canonical" href="https://tboy450.github.io/3d-printing/" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="stylesheet" href="/assets/site.css?v=logo-20261119" />
+  <style>
+    .printing-hero { max-width: 1080px; padding-block: 54px 28px; }
+    .printing-hero .brand { margin-top: 26px; }
+    .printing-hero h1 { margin-block: 24px 12px; }
+    .printing-hero .lede { max-width: 65ch; }
+    .printing-main { max-width: 1080px; padding-bottom: 52px; }
+    .printing-section { margin-top: 36px; scroll-margin-top: 24px; }
+    .printing-section h2 { margin-bottom: 14px; }
+    .printing-section > p { max-width: 70ch; color: var(--silver); }
+    .print-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 16px; }
+    .kingquad-process { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 660px) { .kingquad-process { grid-template-columns: minmax(0, 1fr); } }
+    .print-card { margin: 0; min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+    .print-photo { display: block; background: #0a141c; }
+    .print-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
+    .print-card figcaption { padding: 14px 18px 16px; color: var(--silver); font-size: .9rem; }
+    .print-card figcaption strong { display: block; margin-bottom: 4px; color: var(--text); }
+    .print-video { max-width: 680px; margin: 16px auto 0; }
+    .print-video video { display: block; width: 100%; height: auto; background: #0a141c; }
+    @media (max-width: 620px) { .printing-hero { padding-top: 36px; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="wrap printing-hero">
+    <a class="btn" href="/">← Back to HASK projects</a>
+    <div class="brand">
+      <img class="emblem" src="/assets/hask-logo.webp" alt="HASK logo" width="512" height="512" />
+      <div class="wordmark"><span class="bar"></span><strong>HASK</strong><small>Hybridized Business Solutions</small></div>
+    </div>
+    <h1>3D Design <span>&amp; Printing</span></h1>
+    <p class="lede">Physical prints and design experiments from the HASK workshop.</p>
+    <nav class="page-links" aria-label="3D printing examples">
+      <a class="btn" href="#lithophane">Portrait lithophane</a>
+      <a class="btn" href="#kingquad-700-bracket">KingQuad bracket</a>
+    </nav>
+  </header>
+
+  <main class="wrap printing-main" id="content">
+    <section class="printing-section" id="lithophane" aria-labelledby="lithophane-title">
+      <h2 id="lithophane-title">Printed portrait lithophane</h2>
+      <p>I turned a portrait of a person and a dog into a 3D-printed relief. Thin areas pass more light than thick ones. When the print is lit from behind, those differences bring out the face, folds in the clothing, and the dog's fur.</p>
+      <div class="print-grid">
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/lithophane-backlit.webp" aria-label="Enlarge the backlit lithophane">
+            <img src="/assets/printing/lithophane-backlit.webp" alt="Backlit portrait lithophane showing a seated person beside a reclining dog" width="1236" height="930" />
+          </a>
+          <figcaption><strong>Lit from behind</strong>Transmitted light reveals the portrait and its gray tones.</figcaption>
+        </figure>
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/lithophane-surface.webp" aria-label="Enlarge the printed relief photo">
+            <img src="/assets/printing/lithophane-surface.webp" alt="White raised relief of the same portrait photographed under room light" width="1113" height="930" />
+          </a>
+          <figcaption><strong>Under room light</strong>The surface shows the raised details of the print.</figcaption>
+        </figure>
+      </div>
+      <figure class="print-card print-video">
+        <video controls muted playsinline preload="metadata" width="800" height="600" poster="/assets/printing/lithophane-surface.webp" aria-label="Lithophane lighting demonstration">
+          <source src="/assets/printing/lithophane-lighting.mp4" type="video/mp4" />
+        </video>
+        <figcaption><strong>Four-second lighting demo</strong>The print moves in front of a light and the relief becomes a high-contrast portrait. Silent video.</figcaption>
+      </figure>
+    </section>
+    <section class="printing-section" id="kingquad-700-bracket" aria-labelledby="kingquad-700-bracket-title">
+      <h2 id="kingquad-700-bracket-title">Suzuki KingQuad 700 headlight bracket</h2>
+      <p>I reverse-engineered the metal headlight bracket and 3D-printed a prototype for a fit check. The comparison helped identify where the shape and mounting tabs needed more work.</p>
+      <div class="print-grid kingquad-process">
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/kingquad-700-original-reference.webp" aria-label="Enlarge original assembly">
+            <img src="/assets/printing/kingquad-700-original-reference.webp" alt="The original metal bracket held beside a gridded mat" width="1280" height="960" loading="lazy" />
+          </a>
+          <figcaption><strong>Original assembly</strong>The original assembly and its mounting points provided the references for the replacement shape.</figcaption>
+        </figure>
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/kingquad-700-cad-study.webp" aria-label="Enlarge cad model">
+            <img src="/assets/printing/kingquad-700-cad-study.webp" alt="A digital model with mounting tabs and a curved lower frame" width="720" height="552" loading="lazy" />
+          </a>
+          <figcaption><strong>CAD model</strong>A design iteration shows the tabs and lower frame modeled for a fit check.</figcaption>
+        </figure>
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/kingquad-700-bracket-comparison.webp" aria-label="Enlarge printed fit prototype">
+            <img src="/assets/printing/kingquad-700-bracket-comparison.webp" alt="The original metal assembly beside the white printed prototype" width="1280" height="707" loading="lazy" />
+          </a>
+          <figcaption><strong>Printed fit prototype</strong>The side-by-side comparison shows how the printed shape and mounting points line up with the original.</figcaption>
+        </figure>
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/kingquad-700-fit-tab.webp" aria-label="Enlarge two-hole mounting tab">
+            <img src="/assets/printing/kingquad-700-fit-tab.webp" alt="Close-up of a printed two-hole tab with loose filament along one edge" width="1280" height="826" loading="lazy" />
+          </a>
+          <figcaption><strong>Two-hole mounting tab</strong>The print angle left the tab slightly off. This prototype is at the fit-check stage. Installed fit and load testing are pending.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-foot">
+    <img class="foot-logo" src="/assets/hask-logo-128.webp" alt="HASK logo" width="128" height="128" loading="lazy" />
+    <p><strong>HASK – Hybridized Business Solutions.</strong></p>
+    <p>© 2026 Tristan Boyd Hash · <a href="/#contact">Work with HASK</a></p>
+  </footer>
+</body>
+</html>
