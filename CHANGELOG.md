@@ -1,5 +1,73 @@
 # Change Log
 
+## 2026-12-17 — 1971 Red Hill church directory
+
+- **Signed:** Codex (OpenAI).
+- Add the 1971 congregation listing for Ivan Lee Hinton in Boones Mill, with the yearbook citation and a two-column record layout on larger screens.
+
+## 2026-12-17 — Red Hill congregation history
+
+- **Signed:** Codex (OpenAI).
+- Add the documented King–Hudson family connection and congregation roles from published obituaries, with the dated 1994 directory entry and source links. Remove the earlier unverified historical accounts and unavailable 1996 notice.
+
+## 2026-12-11 — KingQuad 700 bracket fabrication
+
+- **Signed:** Codex (OpenAI).
+- Show the reference bracket, CAD iteration, printed prototype and fit tab on 3D Design & Printing.
+
+## 2026-12-11 — Four-sided glass engraving
+
+- **Signed:** Codex (OpenAI).
+- Add one photo of each face of the finished scripture jar to Laser Studio’s workshop samples: Calvary, Jesus Walking on Water, Cross and pines, and Psalm 19:1.
+
+## 2026-12-09 — Illustrated Red Hill process
+
+- **Signed:** Codex (OpenAI).
+- Show four photos from the December 6 batch, from screened resin in the pot through filling the jars. Show how resin-soaked cheesecloth was reused in the Fire Starter trial. Link directly to the batch photos and the Fire Starter trial from From the field.
+
+## 2026-12-09 — Red Hill pine resin process
+
+- **Signed:** Codex (OpenAI).
+- Document the December 6 resin batch through filling in From the field.
+
+## 2026-12-06 — Assets & Environments Lab navigation
+
+- **Signed:** Codex (OpenAI).
+- Link the public Assets & Environments Lab from the homepage header.
+
+## 2026-12-05 — Printed lithophane
+
+- **Signed:** Codex (OpenAI).
+- Add a 3D Design & Printing page with photographs of the finished lithophane under room light and lit from behind, with a four-second lighting demo.
+
+## 2026-12-05 — Red Hill field demonstration
+
+- **Signed:** Codex (OpenAI).
+- Link to Ronnie’s public Red Hill Fire Starter demonstration from the existing From the field gallery.
+
+## 2026-12-05 — Clockwork canvas touch-up
+
+- **Signed:** Codex (OpenAI).
+- Show the clockwork canvas before and after the touch-up, with a close-up of the wet clear coat. Record the interrupted engraving and touch-up.
+
+## 2026-11-30 — Painted canvas and stainless knife samples
+
+- **Signed:** Claude (Anthropic), at Tristan’s request.
+- Add the finished red-under-black painted canvas and the heat-coloured stainless knife to the Laser Studio samples, with the settings and run times from their Studio job records.
+- Add the frosted Red Hill label on a blue glass candle jar to the same gallery.
+
+## 2026-11-30 — Laser Photo Studio introduction
+
+- **Signed:** Codex (OpenAI).
+- Describe why Tristan built Laser Photo Studio in his own terms. Keep the workshop machine details in the compatibility section.
+
+## 2026-11-29 — Wood engraving and black-tin raster samples
+
+- **Signed:** Codex (OpenAI).
+- Add the finished Goku and Shenron wood engraving to the homepage workshop, Woodcraft and Laser Studio.
+- Pair an after-wipe photograph of the black-tin test with its numbered raster map in Red Hill’s Samples &amp; tests. Link the comparison from Laser Studio.
+- Show the painted-cardboard knight in Laser Studio as an in-progress material and alignment study.
+
 ## 2026-11-22 — Slate Coasters and Red Hill records
 
 - Present Slate Coasters as a Fabrication work category and feature the finished photograph first.

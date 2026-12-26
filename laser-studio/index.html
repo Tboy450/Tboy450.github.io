@@ -69,6 +69,14 @@
     .studio-cyborg { max-width:760px; margin-top:24px; scroll-margin-top:24px; }
     .studio-cyborg h3 { margin:0; }
     .studio-cyborg p { margin:4px 0 12px; color:var(--silver); }
+    .clockwork-study { margin-top:32px; scroll-margin-top:24px; }
+    .clockwork-study h3 { margin:0 0 8px; }
+    .clockwork-study p { max-width:74ch; margin:0 0 16px; color:var(--silver); }
+    .clockwork-study .studio-gallery img, .clockwork-study video { display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:contain; border-radius:8px; background:#070d13; }
+    .glass-jar-study { margin:20px 0 32px; scroll-margin-top:24px; }
+    .glass-jar-study h3 { margin:0 0 8px; }
+    .glass-jar-study p { max-width:74ch; margin:0 0 16px; color:var(--silver); }
+    .glass-jar-study .studio-gallery img { aspect-ratio:3/4; object-fit:contain; background:#070d13; }
     h2[id] { scroll-margin-top:24px; }
     @media(max-width:760px) { .studio-slate { grid-template-columns:1fr; } .studio-preview { max-width:440px; width:100%; justify-self:center; } .studio-gallery { grid-template-columns:1fr; } }
     @media(max-width:620px) { section[aria-labelledby="latest-development"] .page-grid { grid-template-columns:1fr; } }
@@ -123,14 +131,15 @@
     <nav class="page-links studio-nav" aria-label="Laser Studio sections">
       <a class="btn" href="#software">Explore the software</a>
       <a class="btn" href="#physical-samples">Workshop samples</a>
+      <a class="btn" href="#four-sided-glass-jar">Four-sided glass jar</a>
       <a class="btn" href="#latest-development">Development updates</a>
       <a class="btn" href="#machine">Machine compatibility</a>
     </nav>
     <section class="page-section" aria-labelledby="why-built">
       <p class="eyebrow">The reason for the software</p>
       <h2 id="why-built">Understand the controls. Control the result.</h2>
-      <p>Laser Photo Studio grew out of hands-on frustration with the existing LaserGRBL workflow: controls that did not explain their effects, too little useful control over the job, and technical labels that obscured what the machine would actually do. The goal is practical control with explanations tied to the picture, the material and the movement.</p>
-      <p>That work has produced a functioning desktop application: image treatments, saved material settings, placement previews, command checks, job records and run controls. The interface continues to be refined as real projects expose confusing labels or missing adjustments.</p>
+      <p>I built Laser Photo Studio because I wanted more control over my engraving jobs and an interface that made it clear what each setting would actually do.</p>
+      <p>The desktop app includes image treatments, saved material settings, placement previews, command checks, job records and run controls. I refine the controls and their explanations as I use the app on workshop projects.</p>
     </section>
     <section class="page-section intro-panel" aria-labelledby="workflow">
       <p class="eyebrow">The working sequence</p>
@@ -151,7 +160,7 @@
       <div class="page-grid">
         <article class="page-card">
           <h3>Settings saved for the material</h3>
-          <p>Presets distinguish settings with recorded U20 samples from external starting points, experimental options and user-saved presets. Each can carry its explanation, matching LaserGRBL settings and supporting sample photos. A sample supports its recorded setup, not every workpiece of the same material.</p>
+          <p>Presets distinguish settings with recorded U20 samples from external starting points, experimental options and user-saved presets. Each preset can include an explanation and supporting sample photos. A sample documents how the recorded setup performed.</p>
         </article>
         <article class="page-card">
           <h3>Choose how the image is marked</h3>
@@ -237,7 +246,35 @@
     <section class="page-section" aria-labelledby="physical-samples">
       <p class="eyebrow">Work already made</p>
       <h2 id="physical-samples">The samples that shaped the software</h2>
+      <article id="four-sided-glass-jar" class="glass-jar-study" aria-labelledby="four-sided-glass-jar-title">
+        <h3 id="four-sided-glass-jar-title">Four-sided scripture jar</h3>
+        <p>Four designs engraved on one square glass jar. Each face was aligned and engraved separately in Laser Photo Studio.</p>
+        <div class="studio-gallery">
+          <figure>
+            <a href="/assets/workshop/scripture-glass-jar-calvary.webp"><img src="/assets/workshop/scripture-glass-jar-calvary.webp" width="1067" height="1550" loading="lazy" alt="An engraved portrait of Jesus above the three crosses and the open tomb" /></a>
+            <figcaption><strong>Calvary</strong></figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/workshop/scripture-glass-jar-walking-on-water.webp"><img src="/assets/workshop/scripture-glass-jar-walking-on-water.webp" width="975" height="1550" loading="lazy" alt="An engraving of Jesus reaching forward as he walks on stormy water" /></a>
+            <figcaption><strong>Jesus Walking on Water</strong></figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/workshop/scripture-glass-jar-cross-and-pines.webp"><img src="/assets/workshop/scripture-glass-jar-cross-and-pines.webp" width="937" height="1550" loading="lazy" alt="A draped cross, pine boughs, waterfalls and a crown of thorns engraved on glass" /></a>
+            <figcaption><strong>Cross and pines</strong></figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/workshop/scripture-glass-jar-psalm-19-1.webp"><img src="/assets/workshop/scripture-glass-jar-psalm-19-1.webp" width="936" height="1550" loading="lazy" alt="The words of Psalm 19:1 engraved above a landscape with rays of light" /></a>
+            <figcaption><strong>Psalm 19:1</strong></figcaption>
+          </figure>
+        </div>
+      </article>
       <div class="studio-gallery">
+        <figure id="painted-canvas-jesus"><a href="/assets/workshop/jesus-on-water-painted-canvas-20261130.webp"><img src="/assets/workshop/jesus-on-water-painted-canvas-20261130.webp" width="960" height="1280" loading="lazy" alt="Jesus walking on stormy water, revealed in red through black paint on a canvas" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Red canvas under black paint</strong>Jesus on the water, 7 15/16 × 9 15/16 in. The laser removes the black paint to show the red canvas: Floyd dots at 0.15 mm, 20% power, 3,500 mm/min, three cooling sweeps, about 2½ hours.</figcaption></figure>
+        <figure id="blue-glass-jar"><a href="/assets/workshop/red-hill-blue-glass-jar-20261130.webp"><img src="/assets/workshop/red-hill-blue-glass-jar-20261130.webp" width="960" height="1280" loading="lazy" alt="Red Hill Forest Products Pine Salve oval label frosted into a cobalt-blue glass candle jar" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Frosted label on blue glass</strong>An 81 × 63.5 mm Red Hill oval on a bare cobalt-blue jar, run flat on the bed: Stucki dots at 0.1 mm, 100% power, 1,000 mm/min, about 52 minutes. The laser frosts the glass so the lettering stays clear blue.</figcaption></figure>
+        <figure id="stainless-knife-colours"><a href="/assets/workshop/ghostface-stainless-knife-colours-20261130.webp"><img src="/assets/workshop/ghostface-stainless-knife-colours-20261130.webp" width="1200" height="900" loading="lazy" alt="Stainless chef’s knife engraved with a masked figure over waves in bronze, purple and blue heat colours" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Heat colours on a stainless knife</strong>A 155 × 35 mm design with no ink or coating. A very slow pass (Floyd 0.1 mm, 100% power, 24 mm/min, about 6 h 50 min) oxidises the steel into colours that shift with the light.</figcaption></figure>
+        <figure><a href="/woodworking/#goku-shenron-wood"><img src="/assets/workshop/goku-shenron-wood-engraving.webp" width="1110" height="1225" loading="lazy" alt="Finished wood engraving of Goku beneath the dragon Shenron" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Dragon Ball Z wood engraving</strong>Goku and Shenron on an 8 × 10 in board, with the finished piece shown in Woodcraft.</figcaption></figure>
+        <figure><a href="/red-hill/#black-tin-raster"><img src="/assets/workshop/black-tin-raster-after-wipe.webp" width="1080" height="1000" loading="lazy" alt="Black coated tin lid with rows of laser test marks after wiping" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Black-tin raster test</strong>A photographed test lid paired with the numbered map of 88 planned swatches.</figcaption></figure>
+        <figure id="painted-cardboard-knight"><a href="/assets/workshop/painted-cardboard-knight.webp"><img src="/assets/workshop/painted-cardboard-knight.webp" width="972" height="1220" loading="lazy" alt="Armored knight marked in warm tones across a dark painted cardboard panel" style="object-fit:contain;background:#070d13" /></a><figcaption><strong>Knight on painted cardboard</strong>A coating and alignment study in progress. The board may have shifted on a later pass.</figcaption></figure>
         <figure><a href="/woodworking/"><img src="/assets/workshop/north-pole-plank.webp" width="800" height="600" loading="lazy" alt="North Pole artwork engraved on a pine plank" /></a><figcaption><strong>Layered pine engraving</strong>Wood shading, lettering and grain response informed the image treatment.</figcaption></figure>
         <figure><a href="/red-hill/#cards"><img src="/assets/workshop/red-hill-business-card.webp" width="800" height="600" loading="lazy" alt="Red Hill artwork engraved on a black anodized business card" /></a><figcaption><strong>Anodized cards</strong>Dot patterns, light-on-dark artwork and placement on small parts.</figcaption></figure>
         <figure><a href="/red-hill/#latest-lid"><img src="/assets/workshop/red-hill-rock-lid-20261116-t.webp" width="640" height="572" loading="lazy" alt="Latest Red Hill Rock-design tin sample" /></a><figcaption><strong>Red Hill tin trials</strong>Fine lettering, slow-feed tests, finish comparisons and documented revisions.</figcaption></figure>
@@ -254,6 +291,27 @@
           <figure>
             <a href="/assets/workshop/cyborg-tin-first-pass.webp" data-studio-photo><img src="/assets/workshop/cyborg-tin-first-pass.webp" width="1280" height="960" loading="lazy" alt="Partly marked cyborg design on a black tin lid resting on the laser bed" /></a>
             <figcaption><strong>First-pass study</strong>Earlier trial photographed on the laser bed.</figcaption>
+          </figure>
+        </div>
+      </article>
+      <article id="clockwork-canvas" class="clockwork-study" aria-labelledby="clockwork-canvas-title">
+        <h3 id="clockwork-canvas-title">Clockwork landscape on canvas</h3>
+        <p>The main engraving on this 9 × 12 in canvas stopped at 67.25%. A separate touch-up targeted the three circled areas and stopped before completion. The after photo and video show the clear gloss coat while it was still wet.</p>
+        <div class="studio-gallery">
+          <figure>
+            <a href="/assets/workshop/clockwork-canvas-before-touchup.webp"><img src="/assets/workshop/clockwork-canvas-before-touchup.webp" width="960" height="1280" loading="lazy" alt="Blue clockwork landscape after the interrupted engraving, with three areas outlined in red for touch-up" /></a>
+            <figcaption><strong>Before touch-up</strong>The circled areas mark the figure by the hourglass, the hexagon on the wave clock and the staircase along the right edge.</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/workshop/clockwork-canvas-after-touchup-wet-coat.webp"><img src="/assets/workshop/clockwork-canvas-after-touchup-wet-coat.webp" width="960" height="1280" loading="lazy" alt="The clockwork landscape after touch-up, with light reflecting off the still-wet clear coat" /></a>
+            <figcaption><strong>After touch-up · wet clear coat</strong>Reflections from the wet finish are visible across the lower portion of the canvas.</figcaption>
+          </figure>
+          <figure>
+            <video controls muted playsinline preload="none" poster="/assets/workshop/clockwork-canvas-after-touchup-wet-coat.webp" width="540" height="720" aria-label="Close-up video of reflections moving across the wet clear coat on the clockwork canvas">
+              <source src="/assets/video/clockwork-canvas-wet-coat-20261203.mp4" type="video/mp4" />
+              <a href="/assets/video/clockwork-canvas-wet-coat-20261203.mp4">Open the clockwork canvas video</a>
+            </video>
+            <figcaption><strong>Wet finish in moving light</strong>A short, silent close-up shows how the reflection shifts with viewing angle.</figcaption>
           </figure>
         </div>
       </article>
@@ -307,10 +365,10 @@
       <details class="studio-details">
         <summary><h2 id="machine-title">Current machine compatibility</h2></summary>
         <div class="studio-fold-content" id="machine">
-          <p>The workshop installation connects to a Tronxy Ultrabot U20 using its Grbl controller. The connection checks and movement rules below describe that installation; the purpose of the application is to make engraving setup and control clearer.</p>
+          <p>The workshop setup uses a Tronxy Ultrabot U20 with an auxiliary software interface for remote control.</p>
           <div class="page-grid">
             <article class="page-card">
-              <h3>Controller constraints</h3>
+              <h3>Studio controls and checks</h3>
               <ul>
                 <li>Does not home the machine.</li>
                 <li>Refuses controller setting changes through the job workflow.</li>

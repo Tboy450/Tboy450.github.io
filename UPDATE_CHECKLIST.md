@@ -1,5 +1,11 @@
 # Tristan Boyd Hash · Projects - Website Update Checklist
 
+## Laser Photo Studio copy checks
+
+- [ ] When reusing an older branch, draft or layout, compare its Laser Photo Studio copy with current main before bringing it over. Preserve Tristan’s stated reason for building Studio: more control over engraving and clear explanations of what the settings do.
+- [ ] Keep compatibility wording in the machine section. The workshop U20 uses an auxiliary software interface for remote control. Verify the actual control path before adding claims about hardware, firmware or protocols.
+- [ ] Before merging a site update that touches this copy, check the introduction, presets, machine section and homepage Studio card for older wording that may have returned. After publishing, check those same sections at their public URLs.
+
 ## November 17 — Laser Studio source and website sync
 
 - [x] Add the verified LinkedIn profile and existing professional-mode Facebook profile beside the homepage email contacts at the owner’s request.
