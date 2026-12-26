@@ -41,6 +41,11 @@
 - **Signed:** Codex (OpenAI).
 - Link the public Assets & Environments Lab from the homepage header.
 
+## 2026-12-05 — Red Hill slate gallery caption
+
+- **Signed:** Codex (OpenAI).
+- Put the matched Red Hill slate elapsed time beside its finished photograph in Laser Photo Studio.
+
 ## 2026-12-05 — Printed lithophane
 
 - **Signed:** Codex (OpenAI).
