@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-26 — Black-tin raster results
+
+- **Signed:** Codex (OpenAI).
+- Show the wiped lid, the two separate raster comparisons and the combined results, with the November 29 settings for all 27 completed swatches.
+
 ## 2026-12-17 — 1971 Red Hill church directory
 
 - **Signed:** Codex (OpenAI).
