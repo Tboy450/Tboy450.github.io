@@ -84,9 +84,9 @@
     .camera-plan h4 { margin: 0 0 8px; }
     .camera-plan ol { padding-left: 1.4em; margin: 0; }
     .camera-plan li + li { margin-top: .4em; }
-    .camera-study .studio-details img { display: block; width: 100%; height: auto; }
-    .camera-study .studio-gallery { margin-bottom:16px; }
-    .camera-study .studio-gallery img { object-fit:contain; background:#070d13; }
+    .illustration-frame { max-width:760px; height:min(82vh,900px); overflow-y:auto; margin:0 0 12px; border:1px solid var(--line); border-radius:14px; background:#0e1014; }
+    .illustration-frame:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+    .illustration-frame img { display:block; width:100%; height:auto; }
     h2[id] { scroll-margin-top:24px; }
     @media(max-width:760px) { .studio-slate { grid-template-columns:1fr; } .studio-preview { max-width:440px; width:100%; justify-self:center; } .studio-gallery { grid-template-columns:1fr; } }
     @media(max-width:620px) { section[aria-labelledby="latest-development"] .page-grid { grid-template-columns:1fr; } }
@@ -263,31 +263,11 @@
       <p class="eyebrow">Work already made</p>
       <h2 id="physical-samples">The samples that shaped the software</h2>
       <article id="camera-line-up" class="camera-study" aria-labelledby="camera-line-up-title">
-        <h3 id="camera-line-up-title">Camera line-up for a nine-tin jig</h3>
-        <p>On December 25, 2026, I used a GoPro MAX and separate analysis scripts to check nine lid positions before engraving. A 1% laser dot traced each design’s perimeter. Correcting the angled view let me compare the circles with the lid edges in millimeters.</p>
-        <p>The camera angle limited placement estimates to about 0.5 mm side to side and 1 mm or more front to back. I made the final adjustments by eye with Studio’s perimeter check. The job used my positions.</p>
-        <div class="studio-gallery">
-          <figure>
-            <a href="/assets/workshop/nine-tin-camera-trace-20261225.webp"><img src="/assets/workshop/nine-tin-camera-trace-20261225.webp" width="1072" height="713" loading="lazy" alt="Camera view of nine black tins with the glowing path of a low-power laser dot traced around each lid" /></a>
-            <figcaption><strong>The dot draws, the camera watches</strong>The viewer recorded 1,845 frames in 97.8 seconds, including 1,744 during the 93.1-second trace. The stack highlights the dot’s path.</figcaption>
-          </figure>
-          <figure>
-            <a href="/assets/workshop/nine-tin-camera-delay-20261225.webp"><img src="/assets/workshop/nine-tin-camera-delay-20261225.webp" width="624" height="425" loading="lazy" alt="Close-up of the laser head over a tin, with a green circle on the visible blue dot and a red circle where the controller reports the laser to be" /></a>
-            <figcaption><strong>Matching the dot to the head</strong>Red shows the reported head position. Green marks its position 0.48 seconds earlier, aligned with the visible dot.</figcaption>
-          </figure>
-          <figure>
-            <a href="/red-hill/#nine-tin-run"><img src="/assets/workshop/red-hill-nine-tins-20261225-t.webp" width="720" height="540" loading="lazy" alt="Nine engraved black Red Hill tin lids in three rows on a wooden board" /></a>
-            <figcaption><strong>How they came out</strong>100% power, 250 mm/min, lines 0.15 mm apart. <a href="/red-hill/#nine-tin-run">See the finished Red Hill lids</a>.</figcaption>
-          </figure>
+        <h3 id="camera-line-up-title">Giving the Laser GoPro MAX Eyes</h3>
+        <p>How I used a GoPro MAX and the 1% laser dot to line up nine tins on December 25, 2026, how it was made, and how it could go into Studio.</p>
+        <div class="illustration-frame" tabindex="0" role="region" aria-label="Giving the Laser GoPro MAX Eyes, full illustration">
+          <a href="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp"><img src="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp" width="1200" height="11873" alt="Giving the Laser GoPro MAX Eyes: the full illustration, from the dot trace and stacked pictures through measuring, fixing positions, the nine finished tins, the real numbers and the plan for Studio" /></a>
         </div>
-        <p>To match frames to head reports, I applied a 0.44-second offset plus a 0.04-second adjustment from the fit. At 25 mm/s, that 0.48-second delay corresponds to 12 mm of travel. It affects measuring only and can’t move a burn: the laser never uses the camera while it prints.</p>
-        <details class="studio-details" id="camera-illustration">
-          <summary>View the 13-step camera study</summary>
-          <div>
-            <p>The illustration follows the trace through measurement, corrections and the finished lids. The yellow panel sketches one possible jig check.</p>
-            <a href="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp"><img src="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp" width="1200" height="11873" loading="lazy" alt="Thirteen illustrated stages of the nine-lid alignment study, with trace photos, timing correction, viewing-angle limits, the finished batch and a proposed camera check" /></a>
-          </div>
-        </details>
         <p><a href="/assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp">Open the full-size illustration</a></p>
         <div class="camera-plan" id="camera-plan">
           <h4>Proposed Studio workflow</h4>
