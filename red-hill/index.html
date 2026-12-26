@@ -232,7 +232,11 @@
       .latest-lid .split { align-items: center; }
       .gallery.coatings { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .gallery.coatings .g a { aspect-ratio: 4 / 3; }
+      .illustration-frame { max-width:760px; height:min(82vh,900px); overflow-y:auto; margin:0 0 12px; border:1px solid var(--line); border-radius:14px; background:#0e1014; }
+      .illustration-frame:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+      .illustration-frame img { display:block; width:100%; height:auto; }
       .gallery.nine-lids { grid-template-columns: repeat(auto-fit,minmax(min(100%,320px),1fr)); }
+      .gallery.nine-lids { max-width:760px; }
       .gallery.nine-lids .g img { aspect-ratio: 4/3; height: auto; }
       .gallery.raster-samples { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 820px; }
       .gallery.raster-samples .g a { aspect-ratio: 4 / 3; }
@@ -582,12 +586,16 @@
         <div class="prose">
           <p>I engraved nine black lids in one jig at 100% power and 250 mm/min, scanning left to right with 0.15 mm between rows. Seven lids carry the Pine Salve design. The last two in the front row show a second Red Hill label.</p>
           <p>I used a GoPro MAX to compare each 1% perimeter trace with the rim of its lid. I chose the final positions by eye with Studio’s perimeter check. When the USB connection dropped during the front row, I resumed from the recorded stop point with the same job zero and finished all nine lids.</p>
-          <div class="latest-links"><a class="btn" href="../assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp">Open the 13-step illustration</a><a class="btn" href="/laser-studio/#camera-line-up">Camera test &amp; Studio proposal</a></div>
+          <div class="latest-links"><a class="btn" href="/laser-studio/#camera-line-up">The plan for Studio</a></div>
         </div>
         <div class="gallery nine-lids">
           <figure class="g fit dark"><a href="../assets/workshop/red-hill-nine-tins-20261225.webp" data-lb><img src="../assets/workshop/red-hill-nine-tins-20261225-t.webp" width="720" height="540" loading="lazy" alt="Nine engraved black tin lids in three rows on a wooden board: seven Red Hill Forest Products Pine Salve lids and two with a second Red Hill label" /></a><figcaption><b>All nine, December 25.</b> Finished lids on the jig board.</figcaption></figure>
-          <figure class="g fit dark"><a href="../assets/workshop/nine-tin-camera-trace-20261225.webp" data-lb><img src="../assets/workshop/nine-tin-camera-trace-20261225.webp" width="1072" height="713" loading="lazy" alt="Camera view of nine black tins with the glowing path of a low-power laser dot traced around each lid" /></a><figcaption><b>The 1% trace, stacked.</b> The line follows the recorded dot positions. The glow was added for visibility. The loops at the top are reflections.</figcaption></figure>
         </div>
+        <h3>Giving the Laser GoPro MAX Eyes</h3>
+        <div class="illustration-frame" tabindex="0" role="region" aria-label="Giving the Laser GoPro MAX Eyes, full illustration">
+          <a href="../assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp"><img src="../assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp" width="1200" height="11873" alt="Giving the Laser GoPro MAX Eyes: the full illustration, from the dot trace and stacked pictures through measuring, fixing positions, the nine finished tins, the real numbers and the plan for Studio" /></a>
+        </div>
+        <p><a href="../assets/workshop/nine-tin-camera-line-up-illustration-20261225.webp">Open the full-size illustration</a></p>
       </section>
 
       <section id="latest-lid" class="latest-lid" aria-labelledby="latest-lid-title">
