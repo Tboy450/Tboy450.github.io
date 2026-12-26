@@ -232,18 +232,19 @@
       .latest-lid .split { align-items: center; }
       .gallery.coatings { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .gallery.coatings .g a { aspect-ratio: 4 / 3; }
+      .gallery.raster-samples { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 820px; }
+      .gallery.raster-samples .g a { aspect-ratio: 4 / 3; }
       .raster-lead { margin-block: 16px 32px; align-items: center; }
       .rh .raster-result { max-width: 440px; }
-      .raster-progression { max-width: 1040px; }
-      .rh .raster-progression figure { margin-block: 24px 30px; }
-      .rh .raster-progression figure:first-of-type { max-width: 720px; }
-      .raster-progression h4 { margin: 0 0 10px; }
-      .raster-result img, .raster-progression img { display: block; height: auto; }
+      .raster-progression { max-width: 1040px; margin-top: 36px; scroll-margin-top: 24px; }
+      .rh .raster-progression > figure { margin-block: 24px 30px; }
+      .raster-progression .gallery.raster-samples { margin-block: 20px; }
+      .raster-result img, .raster-progression > figure img { display: block; height: auto; }
       .raster-settings table { width: 100%; max-width: 680px; border-collapse: collapse; font-size: .85rem; }
       .raster-settings caption { text-align: left; color: var(--silver); margin-block: 8px; }
       .raster-settings th, .raster-settings td { padding: 7px 6px; text-align: left; border-bottom: 1px solid var(--line); }
       .latest-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; }
-      @media (max-width: 620px) { .gallery.coatings { grid-template-columns: 1fr; } .latest-lid .vid { order: -1; } }
+      @media (max-width: 620px) { .gallery.coatings, .gallery.raster-samples { grid-template-columns: 1fr; } .latest-lid .vid { order: -1; } }
       .lb { padding: 0; border: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 92vh; overflow: visible; }
       .lb::backdrop { background: rgba(4, 7, 10, 0.88); }
       .lb img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; border-radius: 10px; }
@@ -564,7 +565,7 @@
       </div>
 
       <div class="tab-panel" id="lid-tests" role="tabpanel" aria-labelledby="tab-lid-tests" tabindex="-1">
-        <h2 class="panel-title">Samples &amp; tests</h2><div class="panel-intro"><h2>Engraving samples and test records</h2><div class="route-links"><a href="#latest-lid">First black-tin print</a><a href="#black-tin-raster">Black-tin swatch references</a><a href="#black-tin-second-test">November 29 swatches</a><a href="#black-tin-combined">Combined raster results</a><a href="#rock-design-tin">Rock-design video</a><a href="#red-hill-slate">Square slate</a><a href="#coating-trials">Black finishes</a><a href="#settings">Run records</a><a href="#earlier-lid-trials">Earlier lid trials</a><a href="#jig">Jig &amp; setup</a><a href="#line-dot-title">Line &amp; dot tests</a></div></div>
+        <h2 class="panel-title">Samples &amp; tests</h2><div class="panel-intro"><h2>Engraving samples and test records</h2><div class="route-links"><a href="#latest-lid">First black-tin print</a><a href="#black-tin-raster">Black-tin raster tests</a><a href="#rock-design-tin">Rock-design video</a><a href="#red-hill-slate">Square slate</a><a href="#coating-trials">Black finishes</a><a href="#settings">Run records</a><a href="#earlier-lid-trials">Earlier lid trials</a><a href="#jig">Jig &amp; setup</a><a href="#line-dot-title">Line &amp; dot tests</a></div></div>
 
       <section id="nine-tin-run" class="latest-lid" aria-labelledby="nine-tin-run-title">
         <p class="eyebrow">Batch run · December 25, 2026</p>
@@ -595,42 +596,133 @@
 
       <section id="black-tin-raster" aria-labelledby="black-tin-raster-title">
         <p class="eyebrow">Material tests · November 28–29, 2026</p>
-        <h2 id="black-tin-raster-title">Black-tin raster results</h2>
-        <div class="split raster-lead">
-          <figure class="raster-result">
-            <a href="../assets/workshop/black-tin-raster-follow-up-after-wipe.webp"><img src="../assets/workshop/black-tin-raster-follow-up-after-wipe.webp" width="1080" height="1080" loading="lazy" alt="The full black-coated lid after both runs, with bright marks at the top and darker original marks below" /></a>
-            <figcaption><b>Final wiped lid.</b> The upper marks are from the second run on previously untouched coating.</figcaption>
-          </figure>
-          <div class="prose">
-            <p>Two raster runs on one black-coated lid. The original run programmed 88 positions, including a beam-off control. The November 29 run completed 27 upper swatches. The follow-up targeted a warm finish. The brightest upper marks looked cool silver or stainless-like after wiping, and their appearance changed with viewing angle.</p>
-            <div class="route-links">
-              <a href="../assets/workshop/black-tin-full-lid-results-full.webp">Open full-size combined illustration</a>
-              <a href="../assets/workshop/black-tin-raster-numbered-map.webp">Open original settings map</a>
-              <a href="#black-tin-second-test">See the standalone second run</a>
-              <a href="#black-tin-second-settings">Read the verified November 29 settings</a>
+        <h2 id="black-tin-raster-title">Black-tin raster tests</h2>
+        <div class="route-links"><a href="#black-tin-combined">Both tests together</a><a href="#black-tin-first-test">First test: 88 positions</a><a href="#black-tin-second-test">Second test: 27 swatches</a></div>
+
+        <div id="black-tin-combined" class="raster-progression">
+          <h3>Both tests together</h3>
+          <div class="split raster-lead">
+            <figure class="raster-result">
+              <a href="../assets/workshop/black-tin-raster-follow-up-after-wipe.webp"><img src="../assets/workshop/black-tin-raster-follow-up-after-wipe.webp" width="1080" height="1080" loading="lazy" alt="The full black-coated lid after both tests, with bright second-test swatches at the top and first-test swatches below" /></a>
+              <figcaption><b>The lid after both tests, wiped.</b> Second test at the top, first test below.</figcaption>
+            </figure>
+            <div class="prose">
+              <p><b>73 visible swatches on one black lid:</b> 46 from the first test and 27 from the second. Both tests produced settings worth using again.</p>
+              <p>The numbers come from the same 88-position grid. 01 is the beam-off control. 02–32 were re-run on November 29 with new settings on untouched coating: 27 are done, and 02, 04, 05 and 11 are next. 33–88 keep their November 28 results, with 46 visible marks and 10 settings too light to leave a clear one.</p>
+              <p>Closer rows gave a fuller finish: 0.10 mm looks more solid, and at 0.25 mm the separate lines show.</p>
             </div>
           </div>
-        </div>
-        <div class="raster-progression">
-          <h3>Both runs, in order</h3>
-          <figure id="black-tin-first-test">
-            <h4>1. Original raster · November 28</h4>
-            <a href="../assets/workshop/black-tin-original-numbered-comparison.webp"><img src="../assets/workshop/black-tin-original-numbered-comparison.webp" width="1224" height="1584" loading="lazy" alt="Original wipe photo with numbered locations and a complete diagram of all 88 programmed positions" /></a>
-            <figcaption>The overlay locates the marks that could be matched in the photo. The diagram includes all 88 programmed positions. Some marks are faint. <a href="../assets/workshop/black-tin-original-numbered-comparison.webp">Open the full-size overlay</a> or <a href="../assets/workshop/black-tin-raster-numbered-map.webp">read the original settings map</a>.</figcaption>
+          <div class="raster-settings">
+            <table>
+              <caption>Best swatches from both tests</caption>
+              <thead><tr><th scope="col">Swatch</th><th scope="col">Test</th><th scope="col">Look after wiping</th><th scope="col">Power</th><th scope="col">Speed (mm/min)</th><th scope="col">Spacing (mm)</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">17</th><td>Second</td><td>Bright, even fill</td><td>90%</td><td>100</td><td>0.100</td></tr>
+                <tr><th scope="row">29</th><td>Second</td><td>Bright, even fill</td><td>80%</td><td>140</td><td>0.100</td></tr>
+                <tr><th scope="row">21</th><td>Second</td><td>Bright, even fill</td><td>100%</td><td>250</td><td>0.100</td></tr>
+                <tr><th scope="row">71</th><td>First</td><td>Bright</td><td>80%</td><td>3,000</td><td>0.150</td></tr>
+                <tr><th scope="row">79</th><td>First</td><td>Bright</td><td>100%</td><td>2,400</td><td>0.150</td></tr>
+                <tr><th scope="row">83</th><td>First</td><td>Bright</td><td>80%</td><td>2,000</td><td>0.100</td></tr>
+                <tr><th scope="row">50</th><td>First</td><td>Warm gray</td><td>35%</td><td>4,500</td><td>0.150</td></tr>
+                <tr><th scope="row">65</th><td>First</td><td>Warm tan</td><td>80%</td><td>4,500</td><td>0.150</td></tr>
+                <tr><th scope="row">72</th><td>First</td><td>Warm gray-tan</td><td>35%</td><td>1,200</td><td>0.150</td></tr>
+              </tbody>
+            </table>
+            <p class="note">The second test’s brightest marks look cool silver. Color shifts with the light and viewing angle.</p>
+          </div>
+          <figure>
+            <a href="../assets/workshop/black-tin-full-lid-results-full.webp"><img src="../assets/workshop/black-tin-full-lid-results.webp" width="1480" height="1706" loading="lazy" alt="Combined results board with full-lid photos before and after wiping for each test, detail views, and numbered cards with settings for positions 01 through 88" /></a>
+            <figcaption>Photos, settings and results from both tests, position by position. <a href="../assets/workshop/black-tin-full-lid-results-full.webp">Open the full-size illustration</a>.</figcaption>
           </figure>
-          <figure id="black-tin-second-test">
-            <h4>2. Standalone follow-up · November 29</h4>
-            <a href="../assets/workshop/black-tin-follow-up-registered-comparison.webp"><img src="../assets/workshop/black-tin-follow-up-registered-comparison.webp" width="1810" height="1210" loading="lazy" alt="Four wipe and viewing-angle images for each of the 27 follow-up swatches" /></a>
-            <figcaption>The comparison shows all 27 completed upper swatches before wiping and from three after-wipe views. The artwork’s “Warm raster” title records the target. <a href="../assets/workshop/black-tin-follow-up-registered-comparison.webp">Open the full-size second-run comparison</a>.</figcaption>
+        </div>
+
+        <div id="black-tin-first-test" class="raster-progression">
+          <h3>First test · November 28 · 88 positions</h3>
+          <div class="prose">
+            <p>One black-coated lid, 88 planned swatch positions. The test varied power, engraving speed and row spacing. The run took about 19 min 26 sec from first recorded movement to controller idle.</p>
+            <p>46 positions left a visible mark. Swatches 71, 79 and 83 came out bright, and 50, 65 and 72 leaned warm.</p>
+            <p><a href="../assets/workshop/black-tin-raster-numbered-map.webp">Open the full-size numbered raster map</a> · <a href="../assets/workshop/black-tin-original-numbered-comparison.webp">Open the numbered photo</a></p>
+          </div>
+          <div class="gallery raster-samples">
+            <figure class="g fit dark sample"><a href="../assets/workshop/black-tin-raster-after-wipe.webp" data-lb><img src="../assets/workshop/black-tin-raster-after-wipe.webp" width="1080" height="1000" loading="lazy" alt="After-wipe photo of a round black tin lid with rows of small raster swatches from the first test" /></a><figcaption><b>After wiping.</b> The lid after the first test.</figcaption></figure>
+            <figure class="g fit dark"><a href="../assets/workshop/black-tin-raster-numbered-map.webp" data-lb><img src="../assets/workshop/black-tin-raster-numbered-map.webp" width="2470" height="1430" loading="lazy" alt="Numbered diagram of the first test's 88 planned positions, with a reference table for power, speed and row spacing" /></a><figcaption><b>Numbered raster map.</b> All 88 planned positions and settings.</figcaption></figure>
+            <figure class="g fit dark"><a href="../assets/workshop/black-tin-original-numbered-comparison.webp" data-lb><img src="../assets/workshop/black-tin-original-numbered-comparison.webp" width="1224" height="1584" loading="lazy" alt="First-test photo with numbered locations and a layout of all 88 programmed positions" /></a><figcaption><b>Find your patch.</b> The numbers laid over the photo.</figcaption></figure>
+          </div>
+          <details class="record-fold raster-settings" id="black-tin-first-settings">
+            <summary><span><b>First-test settings</b><small>46 visible swatches</small></span></summary>
+            <div class="record-body">
+              <table>
+                <caption>First test, November 28</caption>
+                <thead><tr><th scope="col">Swatch</th><th scope="col">Power</th><th scope="col">Speed (mm/min)</th><th scope="col">Spacing (mm)</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">33</th><td>12%</td><td>6,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">37</th><td>12%</td><td>4,500</td><td>0.150</td></tr>
+                  <tr><th scope="row">40</th><td>20%</td><td>6,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">42</th><td>12%</td><td>3,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">44</th><td>20%</td><td>4,500</td><td>0.150</td></tr>
+                  <tr><th scope="row">46</th><td>35%</td><td>6,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">47</th><td>12%</td><td>2,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">49</th><td>20%</td><td>3,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">50</th><td>35%</td><td>4,500</td><td>0.150</td></tr>
+                  <tr><th scope="row">52</th><td>50%</td><td>6,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">53</th><td>35%</td><td>2,400</td><td>0.250</td></tr>
+                  <tr><th scope="row">54</th><td>12%</td><td>1,200</td><td>0.150</td></tr>
+                  <tr><th scope="row">55</th><td>20%</td><td>2,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">56</th><td>35%</td><td>2,400</td><td>0.200</td></tr>
+                  <tr><th scope="row">57</th><td>50%</td><td>4,500</td><td>0.150</td></tr>
+                  <tr><th scope="row">58</th><td>35%</td><td>3,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">59</th><td>8%</td><td>600</td><td>0.150</td></tr>
+                  <tr><th scope="row">60</th><td>80%</td><td>6,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">61</th><td>35%</td><td>2,400</td><td>0.150</td></tr>
+                  <tr><th scope="row">62</th><td>20%</td><td>1,200</td><td>0.150</td></tr>
+                  <tr><th scope="row">63</th><td>50%</td><td>3,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">64</th><td>35%</td><td>2,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">65</th><td>80%</td><td>4,500</td><td>0.150</td></tr>
+                  <tr><th scope="row">66</th><td>12%</td><td>600</td><td>0.150</td></tr>
+                  <tr><th scope="row">67</th><td>35%</td><td>2,400</td><td>0.100</td></tr>
+                  <tr><th scope="row">68</th><td>100%</td><td>4,500</td><td>0.150</td></tr>
+                  <tr><th scope="row">69</th><td>80%</td><td>2,000</td><td>0.250</td></tr>
+                  <tr><th scope="row">70</th><td>50%</td><td>2,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">71</th><td>80%</td><td>3,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">72</th><td>35%</td><td>1,200</td><td>0.150</td></tr>
+                  <tr><th scope="row">73</th><td>35%</td><td>2,400</td><td>0.075</td></tr>
+                  <tr><th scope="row">74</th><td>80%</td><td>2,000</td><td>0.200</td></tr>
+                  <tr><th scope="row">75</th><td>20%</td><td>600</td><td>0.150</td></tr>
+                  <tr><th scope="row">76</th><td>80%</td><td>2,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">77</th><td>80%</td><td>2,000</td><td>0.150</td></tr>
+                  <tr><th scope="row">78</th><td>50%</td><td>1,200</td><td>0.150</td></tr>
+                  <tr><th scope="row">79</th><td>100%</td><td>2,400</td><td>0.150</td></tr>
+                  <tr><th scope="row">80</th><td>35%</td><td>2,400</td><td>0.050</td></tr>
+                  <tr><th scope="row">81</th><td>100%</td><td>1,800</td><td>0.150</td></tr>
+                  <tr><th scope="row">82</th><td>35%</td><td>600</td><td>0.150</td></tr>
+                  <tr><th scope="row">83</th><td>80%</td><td>2,000</td><td>0.100</td></tr>
+                  <tr><th scope="row">84</th><td>80%</td><td>1,200</td><td>0.150</td></tr>
+                  <tr><th scope="row">85</th><td>80%</td><td>2,000</td><td>0.075</td></tr>
+                  <tr><th scope="row">86</th><td>50%</td><td>600</td><td>0.150</td></tr>
+                  <tr><th scope="row">87</th><td>80%</td><td>2,000</td><td>0.050</td></tr>
+                  <tr><th scope="row">88</th><td>80%</td><td>600</td><td>0.150</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+
+        <div id="black-tin-second-test" class="raster-progression">
+          <h3>Second test · November 29 · 27 swatches</h3>
+          <div class="prose">
+            <p>A separate set of slower settings, engraved on untouched coating near the top of the same lid in about 23 min 36 sec. The aim was a warm finish. The brightest marks came out cool silver instead.</p>
+            <p>Swatches 17, 29 and 21 were the strongest bright, filled examples. Swatch 16 stood out face-on with visible tracks, and 28 was close behind.</p>
+          </div>
+          <figure>
+            <a href="../assets/workshop/black-tin-follow-up-registered-comparison.webp"><img src="../assets/workshop/black-tin-follow-up-registered-comparison.webp" width="1810" height="1210" loading="lazy" alt="Four wipe and viewing-angle images for each of the 27 second-test swatches" /></a>
+            <figcaption>All 27 swatches before wiping and from three angles after. <a href="../assets/workshop/black-tin-follow-up-registered-comparison.webp">Open the full-size comparison</a>.</figcaption>
           </figure>
           <details class="record-fold raster-settings" id="black-tin-second-settings">
-            <summary><span><b>November 29 run settings</b><small>27 command-verified swatches</small></span></summary>
+            <summary><span><b>Second-test settings</b><small>27 swatches, from the commands that ran</small></span></summary>
             <div class="record-body">
-              <p>Swatches 17, 29 and 21 were the strongest bright, filled examples across the wiped views. Swatch 16 stood out face-on and showed horizontal tracks. Swatch 28 was the closest alternative as the viewing angle changed.</p>
-              <p>These are the marking commands from the completed November 29 run. Power is a percentage of the controller’s configured scale. Feed is in millimeters per minute. Row spacing is in millimeters.</p>
               <table>
-                <caption>Settings by numbered swatch</caption>
-                <thead><tr><th scope="col">Swatch</th><th scope="col">Power</th><th scope="col">Feed (mm/min)</th><th scope="col">Spacing (mm)</th></tr></thead>
+                <caption>Second test, November 29</caption>
+                <thead><tr><th scope="col">Swatch</th><th scope="col">Power</th><th scope="col">Speed (mm/min)</th><th scope="col">Spacing (mm)</th></tr></thead>
                 <tbody>
                   <tr><th scope="row">03</th><td>90%</td><td>250</td><td>0.150</td></tr>
                   <tr><th scope="row">06</th><td>80%</td><td>500</td><td>0.150</td></tr>
@@ -663,11 +755,6 @@
               </table>
             </div>
           </details>
-          <figure id="black-tin-combined">
-            <h4>3. Combined full-lid results</h4>
-            <a href="../assets/workshop/black-tin-full-lid-results-full.webp"><img src="../assets/workshop/black-tin-full-lid-results.webp" width="1480" height="1706" loading="lazy" alt="Combined results board with full-lid photos before and after wiping for each run, detail views, and the numbered swatch roster" /></a>
-            <figcaption>Both runs' before- and after-wipe photos appear together. Position 01 was the beam-off control. Four slower checks at 02, 04, 05 and 11 remain outside the completed follow-up. Numbered positions refer to the programmed layouts. Exact physical overlap by patch ID remains unverified. <a href="../assets/workshop/black-tin-full-lid-results-full.webp">Open the full-size combined illustration</a>.</figcaption>
-          </figure>
         </div>
       </section>
 
