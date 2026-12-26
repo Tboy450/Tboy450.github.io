@@ -1,5 +1,55 @@
 # Change Log
 
+## 2026-12-17 — 1971 Red Hill church directory
+
+- **Signed:** Codex (OpenAI).
+- Add the 1971 congregation listing for Ivan Lee Hinton in Boones Mill, with the yearbook citation and a two-column record layout on larger screens.
+
+## 2026-12-17 — Red Hill congregation history
+
+- **Signed:** Codex (OpenAI).
+- Add the documented King–Hudson family connection and congregation roles from published obituaries, with the dated 1994 directory entry and source links. Remove the earlier unverified historical accounts and unavailable 1996 notice.
+
+## 2026-12-11 — KingQuad 700 bracket fabrication
+
+- **Signed:** Codex (OpenAI).
+- Show the reference bracket, CAD iteration, printed prototype and fit tab on 3D Design & Printing.
+
+## 2026-12-11 — Four-sided glass engraving
+
+- **Signed:** Codex (OpenAI).
+- Add one photo of each face of the finished scripture jar to Laser Studio’s workshop samples: Calvary, Jesus Walking on Water, Cross and pines, and Psalm 19:1.
+
+## 2026-12-09 — Illustrated Red Hill process
+
+- **Signed:** Codex (OpenAI).
+- Show four photos from the December 6 batch, from screened resin in the pot through filling the jars. Show how resin-soaked cheesecloth was reused in the Fire Starter trial. Link directly to the batch photos and the Fire Starter trial from From the field.
+
+## 2026-12-09 — Red Hill pine resin process
+
+- **Signed:** Codex (OpenAI).
+- Document the December 6 resin batch through filling in From the field.
+
+## 2026-12-06 — Assets & Environments Lab navigation
+
+- **Signed:** Codex (OpenAI).
+- Link the public Assets & Environments Lab from the homepage header.
+
+## 2026-12-05 — Printed lithophane
+
+- **Signed:** Codex (OpenAI).
+- Add a 3D Design & Printing page with photographs of the finished lithophane under room light and lit from behind, with a four-second lighting demo.
+
+## 2026-12-05 — Red Hill field demonstration
+
+- **Signed:** Codex (OpenAI).
+- Link to Ronnie’s public Red Hill Fire Starter demonstration from the existing From the field gallery.
+
+## 2026-12-05 — Clockwork canvas touch-up
+
+- **Signed:** Codex (OpenAI).
+- Show the clockwork canvas before and after the touch-up, with a close-up of the wet clear coat. Record the interrupted engraving and touch-up.
+
 ## 2026-11-30 — Painted canvas and stainless knife samples
 
 - **Signed:** Claude (Anthropic), at Tristan’s request.
