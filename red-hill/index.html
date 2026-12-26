@@ -238,7 +238,7 @@
       .gallery.raster-samples .g a { aspect-ratio: 4 / 3; }
       .raster-lead { margin-block: 16px 32px; align-items: center; }
       .rh .raster-result { max-width: 440px; }
-      .raster-progression { max-width: 1040px; margin-top: 36px; scroll-margin-top: 24px; }
+      .raster-progression { max-width: 1040px; margin-top: 36px; scroll-margin-top: 110px; }
       .rh .raster-progression > figure { margin-block: 24px 30px; }
       .raster-progression .gallery.raster-samples { margin-block: 20px; }
       .raster-result img, .raster-progression > figure img { display: block; height: auto; }
@@ -272,6 +272,13 @@
         td { border: 0; padding: 4px 14px; }
         td[data-label]::before { content: attr(data-label); display: block; font: 600 10.5px/1.4 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
         td:first-child { padding-top: 8px; font: 700 1rem/1.3 var(--slab); color: var(--cream); }
+        .raster-settings table { display: table; font-size: .78rem; }
+        .raster-settings caption { display: table-caption; }
+        .raster-settings thead { display: table-header-group; }
+        .raster-settings tbody { display: table-row-group; }
+        .raster-settings tr { display: table-row; border: 0; background: none; }
+        .raster-settings th, .raster-settings td { display: table-cell; padding: 7px 5px; border-bottom: 1px solid var(--line); }
+        .raster-settings th[scope="col"] { font-size: .66rem; letter-spacing: 0; text-transform: none; vertical-align: bottom; }
       }
 
       .knowledge-nav { position:sticky; top:65px; z-index:4; background:var(--bg); display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 30px; border-bottom:1px solid var(--line); padding-bottom:16px; }
