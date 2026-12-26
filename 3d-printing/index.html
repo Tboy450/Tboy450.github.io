@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>3D Design &amp; Printing · HASK</title>
-  <meta name="description" content="A finished HASK lithophane printed from a portrait, shown under room light and lit from behind." />
+  <meta name="description" content="HASK 3D fabrication examples, including a printed portrait lithophane and a Suzuki KingQuad 700 headlight bracket prototype." />
   <meta name="theme-color" content="#070d13" />
   <link rel="canonical" href="https://tboy450.github.io/3d-printing/" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
@@ -19,6 +19,8 @@
     .printing-section h2 { margin-bottom: 14px; }
     .printing-section > p { max-width: 70ch; color: var(--silver); }
     .print-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 16px; }
+    .kingquad-process { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 660px) { .kingquad-process { grid-template-columns: minmax(0, 1fr); } }
     .print-card { margin: 0; min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
     .print-photo { display: block; background: #0a141c; }
     .print-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
@@ -40,6 +42,10 @@
     </div>
     <h1>3D Design <span>&amp; Printing</span></h1>
     <p class="lede">Physical prints and design experiments from the HASK workshop.</p>
+    <nav class="page-links" aria-label="3D printing examples">
+      <a class="btn" href="#lithophane">Portrait lithophane</a>
+      <a class="btn" href="#kingquad-700-bracket">KingQuad bracket</a>
+    </nav>
   </header>
 
   <main class="wrap printing-main" id="content">
@@ -66,6 +72,36 @@
         </video>
         <figcaption><strong>Four-second lighting demo</strong>The print moves in front of a light and the relief becomes a high-contrast portrait. Silent video.</figcaption>
       </figure>
+    </section>
+    <section class="printing-section" id="kingquad-700-bracket" aria-labelledby="kingquad-700-bracket-title">
+      <h2 id="kingquad-700-bracket-title">Suzuki KingQuad 700 headlight bracket</h2>
+      <p>I reverse-engineered the metal headlight bracket and 3D-printed a prototype for a fit check. The comparison helped identify where the shape and mounting tabs needed more work.</p>
+      <div class="print-grid kingquad-process">
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/kingquad-700-original-reference.webp" aria-label="Enlarge original assembly">
+            <img src="/assets/printing/kingquad-700-original-reference.webp" alt="The original metal bracket held beside a gridded mat" width="1280" height="960" loading="lazy" />
+          </a>
+          <figcaption><strong>Original assembly</strong>The original assembly and its mounting points provided the references for the replacement shape.</figcaption>
+        </figure>
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/kingquad-700-cad-study.webp" aria-label="Enlarge cad model">
+            <img src="/assets/printing/kingquad-700-cad-study.webp" alt="A digital model with mounting tabs and a curved lower frame" width="720" height="552" loading="lazy" />
+          </a>
+          <figcaption><strong>CAD model</strong>A design iteration shows the tabs and lower frame modeled for a fit check.</figcaption>
+        </figure>
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/kingquad-700-bracket-comparison.webp" aria-label="Enlarge printed fit prototype">
+            <img src="/assets/printing/kingquad-700-bracket-comparison.webp" alt="The original metal assembly beside the white printed prototype" width="1280" height="707" loading="lazy" />
+          </a>
+          <figcaption><strong>Printed fit prototype</strong>The side-by-side comparison shows how the printed shape and mounting points line up with the original.</figcaption>
+        </figure>
+        <figure class="print-card">
+          <a class="print-photo" href="/assets/printing/kingquad-700-fit-tab.webp" aria-label="Enlarge two-hole mounting tab">
+            <img src="/assets/printing/kingquad-700-fit-tab.webp" alt="Close-up of a printed two-hole tab with loose filament along one edge" width="1280" height="826" loading="lazy" />
+          </a>
+          <figcaption><strong>Two-hole mounting tab</strong>The print angle left the tab slightly off. This prototype is at the fit-check stage. Installed fit and load testing are pending.</figcaption>
+        </figure>
+      </div>
     </section>
   </main>
 
