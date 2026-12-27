@@ -87,6 +87,12 @@
     .illustration-frame { max-width:760px; height:min(82vh,900px); overflow-y:auto; margin:0 0 12px; border:1px solid var(--line); border-radius:14px; background:#0e1014; }
     .illustration-frame:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
     .illustration-frame img { display:block; width:100%; height:auto; }
+    .build-ribbon { position:relative; width:fit-content; margin:20px 14px 26px; padding:8px 20px; border:1px dashed var(--amber); background:linear-gradient(90deg,rgba(245,184,90,.16),rgba(47,208,224,.14)),var(--panel); color:var(--text); font-size:.9rem; line-height:1.35; }
+    .build-ribbon::before,.build-ribbon::after { content:""; position:absolute; top:6px; bottom:-7px; width:26px; z-index:-1; background:var(--amber); opacity:.75; }
+    .build-ribbon::before { left:-15px; clip-path:polygon(0 0,100% 0,100% 100%,0 100%,42% 50%); }
+    .build-ribbon::after { right:-15px; background:var(--cyan); clip-path:polygon(0 0,100% 0,58% 50%,100% 100%,0 100%); }
+    .build-ribbon b { color:var(--amber); font:700 .78rem var(--mono); letter-spacing:.1em; margin-right:8px; text-transform:uppercase; }
+    .build-ribbon small { display:block; margin-top:2px; color:var(--muted); font-size:.78rem; }
     h2[id] { scroll-margin-top:24px; }
     @media(max-width:760px) { .studio-slate { grid-template-columns:1fr; } .studio-preview { max-width:440px; width:100%; justify-self:center; } .studio-gallery { grid-template-columns:1fr; } }
     @media(max-width:620px) { section[aria-labelledby="latest-development"] .page-grid { grid-template-columns:1fr; } }
@@ -127,6 +133,7 @@
     </div>
     <p class="eyebrow" style="margin-top:28px">Digital fabrication · Software · Material testing</p>
     <h1>Laser Photo <span>Studio</span></h1>
+    <p class="build-ribbon"><b>★ 100th build</b> <span>HASK Light Labs</span> <small>Ceremonial ribbon. Not laser-cut. Yet.</small></p>
     <p class="lede">HASK’s engraving software brings image preparation, placement, job checks and material presets into one workshop application.</p>
     <div class="page-links">
       <a class="btn primary" href="#slate-coasters">Slate Coasters</a>
