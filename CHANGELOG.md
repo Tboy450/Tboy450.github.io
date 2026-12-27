@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-27 — 100th build ribbon
+
+- **Signed:** Claude (Anthropic).
+- Add a small ribbon to the Laser Photo Studio page for the app's 100th build, HASK Light Labs.
+
 ## 2026-12-25 — Black-tin raster tests and nine-lid alignment study
 
 - **Signed:** Codex (OpenAI) and Claude (Anthropic).
