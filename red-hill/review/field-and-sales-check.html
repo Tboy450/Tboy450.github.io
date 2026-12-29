@@ -71,11 +71,12 @@ footer{font-size:.92rem}
 .cost{margin:12px 0 4px;padding:14px 16px;border:1px solid var(--rule);border-radius:8px;background:#fffdf6}
 .cost label{display:block;margin:10px 0 4px}.cost input{font:inherit;width:100%;max-width:220px;border:1px solid var(--green);border-radius:4px;padding:6px 8px}.cost p{font-weight:600;margin:.6rem 0 0}
 @media(max-width:360px){.hero{display:none}}
+#olive-oil{scroll-margin-top:1rem}.oil-box,.oil-edit{padding:clamp(14px,3vw,26px);border-radius:10px}.oil-box{background:#173f33;color:#fffdf2;margin:18px 0;font-variant-numeric:tabular-nums}.oil-kicker{color:#f2cb7e;font-size:.82rem;font-weight:750;text-transform:uppercase;letter-spacing:.07em}.oil-bars>div:nth-child(odd){display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px;margin:14px 0 4px}.oil-track{height:17px;background:#365b50;border-radius:4px;overflow:hidden}.oil-track i{display:block;height:100%;background:#c4dfc9}.oil-track #oil-bb{background:#f2cb7e}.oil-track i.loss,.oil-track #oil-bb.loss{background:repeating-linear-gradient(120deg,#ffa88e 0 6px,#a84225 6px 10px)}#oil-result{border-top:1px solid #64877a;margin-top:20px;padding-top:14px}#oil-delta{color:#ffdf99;font:700 clamp(1.3rem,3.6vw,1.9rem)/1.22 Georgia,serif}#oil-min{margin-bottom:0}.oil-edit{background:#fffdf5;border:1px solid var(--rule)}.oil-edit h3{margin-top:0}.oil-edit input{width:100%;min-width:0;padding:9px 6px;font:inherit;border-radius:5px;border:1px solid var(--green);color:var(--ink);background:#fff}.oil-edit input:invalid{outline:2px solid #9e3e14}.oil-price,.oil-fields{display:grid;grid-template-columns:1.15fr 1fr 1fr;align-items:center;gap:9px;font-weight:600}.oil-price{grid-template-columns:2.15fr 1fr;border-bottom:1px solid var(--rule);padding-bottom:12px;margin:15px 0 9px}.oil-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.oil-actions button{font:inherit;font-size:.94rem;font-weight:650;background:#214b3c;color:white;border:1px solid #214b3c;border-radius:6px;padding:9px 12px;cursor:pointer}#oil-reset{background:transparent;color:#214b3c}#oil-line{font-weight:750;padding:10px 0}.oil-edit input:focus-visible,.oil-actions button:focus-visible{outline:3px solid #a66b12;outline-offset:2px}@media print{.oil-box,.oil-edit{break-inside:avoid}.oil-actions{display:none}}
 </style></head>
 <body><main>
 <header><div><div class="tag">Red Hill Forest Products · Planning review</div><h1>Field &amp;<br>sales check</h1><p class="lead">What one delivery would take and how much cash we could lose if sales fall short.</p></div>
 <div class="hero"><svg viewBox="0 0 400 260" role="img" aria-label="Illustration of pine ridges and a resin drop at dusk" xmlns="http://www.w3.org/2000/svg"><circle cx="282" cy="75" r="43" fill="#f2cb7e"/><path d="M0 144 86 72 137 105 181 80 294 146 355 106 400 142V260H0Z" fill="#769185"/><path d="M0 172 75 121 116 155 185 101 277 171 340 140 400 173V260H0Z" fill="#456d60"/><path d="M0 211Q96 165 179 206T400 205V260H0Z" fill="#254c40"/><g fill="#101f1b"><path d="M47 123 17 182h15l-22 29h30v31h14v-31h30l-22-29h15z"/><path d="M99 141 74 189h12l-18 24h26v25h10v-25h26l-18-24h12z"/><path d="M349 126 318 190h15l-22 32h31v26h14v-26h31l-22-32h15z"/><path d="M304 161 284 202h11l-17 23h21v22h10v-22h24l-17-23h11z"/></g><path d="M200 145c-12 21-24 32-24 47a24 24 0 0 0 48 0c0-15-12-26-24-47Z" fill="#edbd66" stroke="#172f2a" stroke-width="4"/><path d="M186 191q-1 10 8 15" fill="none" stroke="#fff2c8" stroke-width="3" stroke-linecap="round"/></svg></div></header>
-<nav aria-label="Jump to a check"><a href="#supply">Barrel counts</a><a href="#downside">Downside</a><a href="#field">Field &amp; sales</a></nav>
+<nav aria-label="Jump to a check"><a href="#supply">Barrel counts</a><a href="#downside">Downside</a><a href="#olive-oil">Olive oil</a><a href="#field">Field &amp; sales</a></nav>
 <section id="supply" aria-labelledby="supply-title">
 <div class="step">Supply · One delivery</div>
 <h2 id="supply-title">How many barrels would it take?</h2>
@@ -165,6 +166,73 @@ footer{font-size:.92rem}
   render();
 })();
 </script>
+<section id="olive-oil" aria-labelledby="oil-title">
+<div class="step">Batch comparison · Olive oil</div>
+<h2 id="oil-title">Would more olive oil earn more per batch?</h2>
+<p><strong>We don’t have a measured increase yet.</strong> Compare two runs using the same amount of resin and the same fill per tin. Extra tins only bring in cash when they sell. Count the cost of making <strong>all</strong> the tins, including samples and leftovers.</p>
+<div class="oil-box">
+<div class="oil-kicker" id="oil-state">Example only · No measured trial data</div>
+<div class="oil-bars" id="oil-bars">
+<div><span>Current batch</span><strong id="oil-pa">$200</strong></div>
+<div class="oil-track"><i id="oil-ba" style="width:90.909%"></i></div>
+<div><span>Olive oil trial</span><strong id="oil-pb">$220</strong></div>
+<div class="oil-track"><i id="oil-bb" style="width:100%"></i></div>
+</div>
+<div id="oil-result" aria-live="polite" aria-atomic="true">
+<strong id="oil-delta">Example · 10% more batch profit</strong>
+<p id="oil-math">20 extra sales at $6 bring in $120. The trial costs $100 more, leaving $20 more for the batch.</p>
+<p id="oil-min">At $6 per tin, the trial needs 117 paid tins to beat the current $200 profit.</p>
+</div>
+</div>
+<p><strong>What would change the answer?</strong> If you make more tins but sell the same number, the extra cost comes straight out of profit. The actual change depends on measured yield, costs and sales.</p>
+<div class="oil-edit">
+<h3>Try your numbers</h3>
+<p>Use the same selling price and time period for both runs. Include the oil, other ingredients, tins, labor, waste, delivery and fees in each full cost. Count each expense once.</p>
+<label class="oil-price" for="oil-price">Price per paid tin ($)<input type="number" id="oil-price" min="0.01" max="999999" step="0.01" value="6" inputmode="decimal"></label>
+<div class="oil-fields"><span></span><b>Current</b><b>Trial</b>
+<span>Tins sold</span><input aria-label="Current paid tins" id="oil-na" type="number" inputmode="numeric" min="0" max="9999999" step="1" value="100"><input aria-label="Trial paid tins" id="oil-nb" type="number" inputmode="numeric" min="0" max="9999999" step="1" value="120">
+<span>Full cost ($)</span><input aria-label="Current total batch cost in dollars" id="oil-ca" type="number" min="0" step="0.01" max="999999999" value="400" inputmode="decimal"><input aria-label="Trial total batch cost in dollars" id="oil-cb" type="number" min="0" step="0.01" max="999999999" value="500" inputmode="decimal">
+</div>
+<div class="oil-actions"><button type="button" id="oil-same">Try no extra sales</button><button type="button" id="oil-reset">Reset example</button></div>
+<p id="oil-line">Example · $20 more per batch (+10%).</p>
+<noscript>Use JavaScript for live calculations. The example above uses 100 and 120 paid tins at $6 and total costs of $400 and $500.</noscript>
+<details><summary>How the comparison works</summary><p>Batch profit = paid tins × price − full cost. Divide the difference in profits by the current profit and multiply by 100. If the current run broke even or lost money, compare dollars instead. Bars show the size of each profit or loss. A striped bar marks a loss.</p></details>
+</div>
+</section>
+<script>
+(()=>{
+const el=id=>document.getElementById("oil-"+id), set=(id,str)=>el(id).textContent=str;
+const inputs=['price','na','nb','ca','cb'].map(el);
+const money=c=>(c<0?'−':'')+'$'+(Math.abs(c)/100).toLocaleString('en-US',{minimumFractionDigits:c%100?2:0,maximumFractionDigits:2});
+function update(){
+ const ex=inputs.every(x=>x.valueAsNumber===Number(x.defaultValue));
+ set('state',ex?'Example only · No measured trial data':'Your scenario · Estimated batch results');
+ const valid=inputs.every(x=>x.value!==''&&x.validity.valid);
+ el('bars').hidden=!valid;
+ if(!valid){set('delta','Enter all five values');set('math','Use whole tin counts, nonnegative costs and a positive price.');set('min','');set('line','Check the highlighted fields.');return}
+ const [p,a,b,ca,cb]=inputs.map((x,i)=>[1,2].includes(i)?x.valueAsNumber:Math.round(x.valueAsNumber*100));
+ const pa=a*p-ca,pb=b*p-cb,d=pb-pa,max=Math.max(Math.abs(pa),Math.abs(pb),1);
+ for(const [k,v] of [['a',pa],['b',pb]]){
+ set('p'+k,money(v)+(v<0?' loss':v===0?' · even':' profit'));
+ const bar=el('b'+k);bar.style.width=(100*Math.abs(v)/max)+'%';bar.classList.toggle('loss',v<0)}
+ const change=d===0?'Same batch profit':money(Math.abs(d))+(d>0?' more':' less')+' per batch';
+ const amt=pa>0?Math.abs(100*d/pa):0;
+ const pct=amt>0&&amt<0.01?'under 0.01%':amt.toLocaleString('en-US',{maximumFractionDigits:2})+'%';
+ const desc=pa>0&&d!==0?pct+(d>0?' more':' less')+' batch profit':change;
+ const prefix=ex?'Example · ':'Scenario · ';
+ set('delta',prefix+desc);
+ set('math',ex?'20 extra sales at $6 bring in $120. The trial costs $100 more, leaving $20 more for the batch.':'Sales receipts '+money(a*p)+' → '+money(b*p)+'. Full cost '+money(ca)+' → '+money(cb)+'. '+change+'.');
+ const n=Math.max(0,Math.floor((pa+cb)/p)+1);
+ set('min',pa<=0?'The current batch has no positive profit to use as a percentage base. Compare the dollar amounts.':'At '+money(p)+' per tin, the trial needs '+n.toLocaleString('en-US')+' paid '+(n===1?'tin':'tins')+' to beat the current '+money(pa)+' profit.');
+ set('line',prefix+change+(pa>0&&d!==0?' ('+(d>0?'+':'−')+pct+')':'')+'.');
+}
+inputs.forEach(x=>x.addEventListener('input',update));
+el('reset').onclick=()=>{inputs.forEach(x=>x.value=x.defaultValue);update()};
+el('same').onclick=()=>{el('nb').value=el('na').value;update()};
+update();
+})();
+</script>
+
 <section id="field" class="corrections" aria-labelledby="corrections"><div class="step">Field notes · Independent review</div><h2 id="corrections">What the review corrected</h2><p><strong>The same crew can install and collect on separate visits.</strong> The original one-month timeline isn’t supported for 40,000–60,000 trees. The study comes from the <strong>University of Florida</strong>.</p>
 <div class="grid">
 <div class="revision"><h3>01 · Field speed and staffing</h3><p><b>Earlier estimate</b> · 80–90 trees per hour from the UF/IFAS video. Even at that rate, two staffed rigs imply roughly 28–47 workdays for 40,000–60,000 trees.</p><p><b>Planning estimate</b> · 61 trees per hour per staffed rig, the published three-hole study rate. For 40,000 trees, allow 82 installation days with one rig or 41 with two. One three-person crew needs 29 more days to collect later. With one crew doing both, that is 111 scheduled workdays at 40,000 trees, plus the wait between visits. Across 40,000–60,000 trees, one rig and one pickup crew need 82–123 install days plus 29–43 pickup days. Two rigs or two pickup crews respectively bring those to 41–62 and 15–22 days.</p></div>
@@ -177,4 +245,4 @@ footer{font-size:.92rem}
 <p><strong>Basis:</strong> 40,000 trees, eight productive hours per day, 61 trees/hour per installation rig, and 0.017 person-hours/tree for pickup. Whole shifts rounded up. With a second staffed rig, installation drops to 41 workdays. The chart holds staffing constant and excludes the waiting interval. The UF study observed collection over 155 days. Actual timing at Red Hill still needs a field trial.</p></section>
 <section><div class="step">02 · Resin &amp; acres</div><h2>Yield decides the acreage</h2><div class="grid"><div class="card"><strong>24.7 acres</strong><span>At 25 oz of finished product per store</span></div><div class="card"><strong>49.3 acres</strong><span>At 50 oz per store</span></div></div><p>Baseline scenario: 36,747 stores, 200 eligible trees per active acre, 3 lb of <em>filtered</em> resin per tree, and no mixing loss. These are active harvest acres, not total land needed, and the store count is not an order.</p><p class="note">Using the two published trial yields and an illustrative 80% filtering recovery instead gives about <strong>28–40 acres</strong> at 25 oz or <strong>56–79 acres</strong> at 50 oz. Check local species, density, and actual filtered yield before budgeting land.</p></section>
 <section><div class="step">03 · Sales &amp; production</div><h2>Retail price isn’t wholesale revenue</h2><div class="grid"><div class="card"><strong>$6 per tin</strong><span>Example wholesale receipt</span></div><div class="card"><strong>$12 per tin</strong><span>Example direct retail receipt</span></div></div><p>Compare the same volume under both pricing models. Use the amount the seller actually receives, then account for labor, packaging, freight, losses, and selling costs before treating any remainder as profit.</p><p>The full 25 oz scenario calls for 918,675 one-ounce tins. If every tin holds one ounce and every lid must be engraved, the line would need about <strong>459 accepted tins per hour</strong> over 250 eight-hour days. With two machines and no downtime, that’s a maximum of about 15.7 seconds per lid per machine. A full 16 seconds would leave the line 18,675 lids short. Actual throughput still needs a timed trial.</p><ol><li>Time installation and pickup on one representative block.</li><li>Weigh the usable resin after filtering and record actual mixing loss.</li><li>Confirm the selling price and time one complete sample box before buying more capacity.</li></ol></section>
-<footer class="source"><p><strong>Field sources</strong> · <a href="https://ufdcimages.uflib.ufl.edu/UF/E0/05/13/36/00001/LAUTURE_J.pdf#page=234">University of Florida field study and labor model, Lauture (2017)</a> · <a href="https://www.youtube.com/watch?v=ETW0v80gbcM&amp;t=135s">UF/IFAS demonstration (2:15)</a>. The barrel and payment examples use planning assumptions. The UF research covers field trials and labor.</p><p>December 19, 2026 · Barrel yield and sales risk · Revision 3</p></footer></main></body></html>
+<footer class="source"><p><strong>Field sources</strong> · <a href="https://ufdcimages.uflib.ufl.edu/UF/E0/05/13/36/00001/LAUTURE_J.pdf#page=234">University of Florida field study and labor model, Lauture (2017)</a> · <a href="https://www.youtube.com/watch?v=ETW0v80gbcM&amp;t=135s">UF/IFAS demonstration (2:15)</a>. The barrel and payment examples use planning assumptions. The UF research covers field trials and labor.</p><p>December 29, 2026 · Barrel yield, sales risk and olive oil comparison · Revision 4</p></footer></main></body></html>
